@@ -1,0 +1,9 @@
+Tests started on: Thu Dec 10 16:34:39 EST 2026
+-----------------------------------------------------
+Test result for:
+/afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_assembler/test02
+Files ../correct-output.txt and output.txt differ
+-----------------------------------------------------
+Error comparison result for: 
+/afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_assembler/test02
+Tests completed on: Thu Dec 10 16:34:39 EST 2026

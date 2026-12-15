@@ -1,0 +1,42 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu Dec 10 15:45:42 2026
+# Process ID         : 2195065
+# Current directory  : /afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea/design_1/test_evb_a_invalid
+# Command line       : xsim -mode tcl -source {xsim.dir/top/xsim_script.tcl}
+# Log file           : /afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea/design_1/test_evb_a_invalid/xsim.log
+# Journal file       : /afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea/design_1/test_evb_a_invalid/xsim.jou
+# Running On         : compute11.eng.umd.edu
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
+# CPU Frequency      : 1000.068 MHz
+# CPU Physical cores : 36
+# CPU Logical cores  : 72
+# Host memory        : 200670 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 204965 MB
+# Available Virtual  : 197251 MB
+#-----------------------------------------------------------
+source xsim.dir/top/xsim_script.tcl
+# xsim {top} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## run all
+Loaded 3 instructions and 7 data tokens
+t=28000 firing 0: mode=SETUP N=0 ctrl_pop=3 data_pop=7
+t=38000 firing 1: mode=  STP N=4 ctrl_pop=2 data_pop=7
+t=68000 firing 2: mode=SETUP N=4 ctrl_pop=2 data_pop=2
+t=78000 firing 3: mode=  EVB N=2 ctrl_pop=1 data_pop=2
+  t=85000 output -> result: 0 status: 1
+t=88000 firing 4: mode=  EVB N=2 ctrl_pop=1 data_pop=1
+  t=95000 output -> result: 0 status: 1
+t=98000 firing 5: mode=SETUP N=2 ctrl_pop=1 data_pop=0
+t=108000 firing 6: mode=  RST N=0 ctrl_pop=0 data_pop=0
+Done: 7 firings, 2 outputs
+$finish called at time : 118 ns : File "/afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea/design_1/test_evb_a_invalid/tb_pea.v" Line 357
+## quit
+INFO: [Common 17-206] Exiting xsim at Thu Dec 10 15:45:46 2026...

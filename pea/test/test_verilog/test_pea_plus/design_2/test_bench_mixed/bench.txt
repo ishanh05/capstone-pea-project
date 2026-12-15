@@ -1,0 +1,3 @@
+start time       383 ns   (first invoke)
+end time         3581 ns   (last FC)
+testbench clock  2 ns

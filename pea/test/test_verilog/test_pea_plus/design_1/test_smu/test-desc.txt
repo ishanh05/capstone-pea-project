@@ -1,0 +1,1 @@
+SMU on a CV that has not been declared: expect one status-1 (invalid A) output. Ported from design_2.

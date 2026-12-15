@@ -1,0 +1,3 @@
+Test count: 1; test failures: 1; error output mismatches: 0
+Test failures: 
+/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_2/test_cycles

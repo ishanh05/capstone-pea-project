@@ -1,0 +1,1 @@
+Assembler rejects CCV/SMU with A, i or s out of range (see expected-errors.txt); SMU with A > 7 still encodes and reports status 1. Ported from design_2.

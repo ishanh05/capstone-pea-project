@@ -1,0 +1,129 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu Dec 10 15:59:57 2026
+# Process ID         : 2219850
+# Current directory  : /afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea_plus/design_1/test_complex
+# Command line       : xsim -mode tcl -source {xsim.dir/top/xsim_script.tcl}
+# Log file           : /afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea_plus/design_1/test_complex/xsim.log
+# Journal file       : /afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea_plus/design_1/test_complex/xsim.jou
+# Running On         : compute11.eng.umd.edu
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
+# CPU Frequency      : 2300.001 MHz
+# CPU Physical cores : 36
+# CPU Logical cores  : 72
+# Host memory        : 200670 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 204965 MB
+# Available Virtual  : 197707 MB
+#-----------------------------------------------------------
+source xsim.dir/top/xsim_script.tcl
+# xsim {top} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## run all
+Loaded 11 instructions and 59 data tokens
+t=148000 firing 0: mode=SETUP N=0 ctrl_pop=11 data_pop=59
+t=158000 firing 1: mode=  STP N=4 ctrl_pop=10 data_pop=59
+t=188000 firing 2: mode=SETUP N=4 ctrl_pop=10 data_pop=54
+t=198000 firing 3: mode=  EVP N=0 ctrl_pop=9 data_pop=54
+  t=219000 output -> result: 15 status: 0
+t=222000 firing 4: mode=SETUP N=0 ctrl_pop=9 data_pop=53
+t=232000 firing 5: mode=  EVB N=2 ctrl_pop=8 data_pop=53
+  t=253000 output -> result: 129 status: 0
+t=256000 firing 6: mode=  EVB N=2 ctrl_pop=8 data_pop=52
+  t=277000 output -> result: 547 status: 0
+t=280000 firing 7: mode=SETUP N=2 ctrl_pop=8 data_pop=51
+t=290000 firing 8: mode=  STP N=10 ctrl_pop=7 data_pop=51
+t=344000 firing 9: mode=SETUP N=10 ctrl_pop=7 data_pop=40
+t=354000 firing 10: mode=  STP N=0 ctrl_pop=6 data_pop=40
+t=368000 firing 11: mode=SETUP N=0 ctrl_pop=6 data_pop=39
+t=378000 firing 12: mode=  EVB N=5 ctrl_pop=5 data_pop=39
+  t=399000 output -> result: 11 status: 0
+t=402000 firing 13: mode=  EVB N=5 ctrl_pop=5 data_pop=38
+  t=423000 output -> result: 2047 status: 0
+t=426000 firing 14: mode=  EVB N=5 ctrl_pop=5 data_pop=37
+  t=447000 output -> result: 88573 status: 0
+t=450000 firing 15: mode=  EVB N=5 ctrl_pop=5 data_pop=36
+  t=471000 output -> result: 1398101 status: 0
+t=474000 firing 16: mode=  EVB N=5 ctrl_pop=5 data_pop=35
+  t=495000 output -> result: 12207031 status: 0
+t=498000 firing 17: mode=SETUP N=5 ctrl_pop=5 data_pop=34
+t=508000 firing 18: mode=  EVP N=0 ctrl_pop=4 data_pop=34
+  t=529000 output -> result: 8 status: 0
+t=532000 firing 19: mode=SETUP N=0 ctrl_pop=4 data_pop=33
+t=542000 firing 20: mode=SETUP N=0 ctrl_pop=3 data_pop=33
+t=552000 firing 21: mode=  STP N=1 ctrl_pop=2 data_pop=33
+t=570000 firing 22: mode=SETUP N=1 ctrl_pop=2 data_pop=31
+t=580000 firing 23: mode=  EVB N=15 ctrl_pop=1 data_pop=31
+  t=601000 output -> result: 3 status: 0
+t=604000 firing 24: mode=  EVB N=15 ctrl_pop=1 data_pop=30
+  t=625000 output -> result: 3 status: 0
+t=628000 firing 25: mode=  EVB N=15 ctrl_pop=1 data_pop=29
+  t=649000 output -> result: 3 status: 0
+t=652000 firing 26: mode=  EVB N=15 ctrl_pop=1 data_pop=28
+  t=673000 output -> result: 3 status: 0
+t=676000 firing 27: mode=  EVB N=15 ctrl_pop=1 data_pop=27
+  t=697000 output -> result: 3 status: 0
+t=700000 firing 28: mode=  EVB N=15 ctrl_pop=1 data_pop=26
+  t=721000 output -> result: 3 status: 0
+t=724000 firing 29: mode=  EVB N=15 ctrl_pop=1 data_pop=25
+  t=745000 output -> result: 3 status: 0
+t=748000 firing 30: mode=  EVB N=15 ctrl_pop=1 data_pop=24
+  t=769000 output -> result: 3 status: 0
+t=772000 firing 31: mode=  EVB N=15 ctrl_pop=1 data_pop=23
+  t=793000 output -> result: 3 status: 0
+t=796000 firing 32: mode=  EVB N=15 ctrl_pop=1 data_pop=22
+  t=817000 output -> result: 3 status: 0
+t=820000 firing 33: mode=  EVB N=15 ctrl_pop=1 data_pop=21
+  t=841000 output -> result: 3 status: 0
+t=844000 firing 34: mode=  EVB N=15 ctrl_pop=1 data_pop=20
+  t=865000 output -> result: 3 status: 0
+t=868000 firing 35: mode=  EVB N=15 ctrl_pop=1 data_pop=19
+  t=889000 output -> result: 3 status: 0
+t=892000 firing 36: mode=  EVB N=15 ctrl_pop=1 data_pop=18
+  t=913000 output -> result: 3 status: 0
+t=916000 firing 37: mode=  EVB N=15 ctrl_pop=1 data_pop=17
+  t=937000 output -> result: 3 status: 0
+t=940000 firing 38: mode=  EVB N=15 ctrl_pop=1 data_pop=16
+  t=961000 output -> result: 3 status: 0
+t=964000 firing 39: mode=  EVB N=15 ctrl_pop=1 data_pop=15
+  t=985000 output -> result: 3 status: 0
+t=988000 firing 40: mode=  EVB N=15 ctrl_pop=1 data_pop=14
+  t=1009000 output -> result: 3 status: 0
+t=1012000 firing 41: mode=  EVB N=15 ctrl_pop=1 data_pop=13
+  t=1033000 output -> result: 3 status: 0
+t=1036000 firing 42: mode=  EVB N=15 ctrl_pop=1 data_pop=12
+  t=1057000 output -> result: 3 status: 0
+t=1060000 firing 43: mode=  EVB N=15 ctrl_pop=1 data_pop=11
+  t=1081000 output -> result: 3 status: 0
+t=1084000 firing 44: mode=  EVB N=15 ctrl_pop=1 data_pop=10
+  t=1105000 output -> result: 3 status: 0
+t=1108000 firing 45: mode=  EVB N=15 ctrl_pop=1 data_pop=9
+  t=1129000 output -> result: 3 status: 0
+t=1132000 firing 46: mode=  EVB N=15 ctrl_pop=1 data_pop=8
+  t=1153000 output -> result: 3 status: 0
+t=1156000 firing 47: mode=  EVB N=15 ctrl_pop=1 data_pop=7
+  t=1177000 output -> result: 3 status: 0
+t=1180000 firing 48: mode=  EVB N=15 ctrl_pop=1 data_pop=6
+  t=1201000 output -> result: 3 status: 0
+t=1204000 firing 49: mode=  EVB N=15 ctrl_pop=1 data_pop=5
+  t=1225000 output -> result: 3 status: 0
+t=1228000 firing 50: mode=  EVB N=15 ctrl_pop=1 data_pop=4
+  t=1249000 output -> result: 3 status: 0
+t=1252000 firing 51: mode=  EVB N=15 ctrl_pop=1 data_pop=3
+  t=1273000 output -> result: 3 status: 0
+t=1276000 firing 52: mode=  EVB N=15 ctrl_pop=1 data_pop=2
+  t=1297000 output -> result: 3 status: 0
+t=1300000 firing 53: mode=  EVB N=15 ctrl_pop=1 data_pop=1
+  t=1321000 output -> result: 5 status: 0
+t=1324000 firing 54: mode=SETUP N=15 ctrl_pop=1 data_pop=0
+t=1334000 firing 55: mode=  RST N=0 ctrl_pop=0 data_pop=0
+Done: 56 firings, 40 outputs
+$finish called at time : 1344 ns : File "/afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea_plus/design_1/test_complex/tb_pea.v" Line 361
+## quit
+INFO: [Common 17-206] Exiting xsim at Thu Dec 10 16:00:01 2026...

@@ -1,0 +1,1 @@
+SMU with p(x) = 32767x at x = +/-32767/32768: s * p(x) wraps to the low 32 bits (two's complement), like EVP overflow.

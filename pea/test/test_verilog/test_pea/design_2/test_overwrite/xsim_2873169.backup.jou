@@ -1,0 +1,25 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Tue Dec  8 16:23:39 2026
+# Process ID         : 2873169
+# Current directory  : /afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea/design_2/test_overwrite
+# Command line       : xsim -mode tcl -source {xsim.dir/top/xsim_script.tcl}
+# Log file           : /afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea/design_2/test_overwrite/xsim.log
+# Journal file       : /afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea/design_2/test_overwrite/xsim.jou
+# Running On         : compute8.eng.umd.edu
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
+# CPU Frequency      : 999.995 MHz
+# CPU Physical cores : 36
+# CPU Logical cores  : 72
+# Host memory        : 200670 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 204965 MB
+# Available Virtual  : 194420 MB
+#-----------------------------------------------------------
+source xsim.dir/top/xsim_script.tcl
+source run.tcl

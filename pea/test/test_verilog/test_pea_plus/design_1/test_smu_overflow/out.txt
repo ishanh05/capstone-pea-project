@@ -1,0 +1,7 @@
+result: 1073676289 status: 0
+result: 1073676289 status: 0
+result: 2147352578 status: 0
+result: -262140 status: 0
+result: 8388480 status: 0
+result: 2147418112 status: 0
+result: 1077903360 status: 0

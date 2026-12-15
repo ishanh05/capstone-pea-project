@@ -1,0 +1,38 @@
+Tests started on: Sat Dec  5 17:25:15 EST 2026
+-----------------------------------------------------
+Test result for:
+/afs/glue.umd.edu/home/glue/a/k/akondury/home/enee408c/team3/test/test_c/test_pea/test01
+-----------------------------------------------------
+Error comparison result for: 
+/afs/glue.umd.edu/home/glue/a/k/akondury/home/enee408c/team3/test/test_c/test_pea/test01
+-----------------------------------------------------
+Test result for:
+/afs/glue.umd.edu/home/glue/a/k/akondury/home/enee408c/team3/test/test_c/test_pea/test02
+-----------------------------------------------------
+Error comparison result for: 
+/afs/glue.umd.edu/home/glue/a/k/akondury/home/enee408c/team3/test/test_c/test_pea/test02
+-----------------------------------------------------
+Test result for:
+/afs/glue.umd.edu/home/glue/a/k/akondury/home/enee408c/team3/test/test_c/test_pea/test03
+-----------------------------------------------------
+Error comparison result for: 
+/afs/glue.umd.edu/home/glue/a/k/akondury/home/enee408c/team3/test/test_c/test_pea/test03
+-----------------------------------------------------
+Test result for:
+/afs/glue.umd.edu/home/glue/a/k/akondury/home/enee408c/team3/test/test_c/test_pea/test04
+-----------------------------------------------------
+Error comparison result for: 
+/afs/glue.umd.edu/home/glue/a/k/akondury/home/enee408c/team3/test/test_c/test_pea/test04
+-----------------------------------------------------
+Test result for:
+/afs/glue.umd.edu/home/glue/a/k/akondury/home/enee408c/team3/test/test_c/test_pea/test05
+-----------------------------------------------------
+Error comparison result for: 
+/afs/glue.umd.edu/home/glue/a/k/akondury/home/enee408c/team3/test/test_c/test_pea/test05
+-----------------------------------------------------
+Test result for:
+/afs/glue.umd.edu/home/glue/a/k/akondury/home/enee408c/team3/test/test_c/test_pea/test06
+-----------------------------------------------------
+Error comparison result for: 
+/afs/glue.umd.edu/home/glue/a/k/akondury/home/enee408c/team3/test/test_c/test_pea/test06
+Tests completed on: Sat Dec  5 17:25:23 EST 2026

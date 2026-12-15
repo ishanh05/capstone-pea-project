@@ -1,0 +1,45 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Sat Dec  5 13:54:56 2026
+# Process ID         : 1322181
+# Current directory  : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea/design_2/test_cycles
+# Command line       : xsim -mode tcl -source {xsim.dir/top/xsim_script.tcl}
+# Log file           : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea/design_2/test_cycles/xsim.log
+# Journal file       : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea/design_2/test_cycles/xsim.jou
+# Running On         : compute9.eng.umd.edu
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
+# CPU Frequency      : 999.980 MHz
+# CPU Physical cores : 36
+# CPU Logical cores  : 72
+# Host memory        : 200670 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 204965 MB
+# Available Virtual  : 146709 MB
+#-----------------------------------------------------------
+source xsim.dir/top/xsim_script.tcl
+# xsim {top} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## run all
+PEA design_2 cycle counts (invoke -> FC, per instruction)
+instr  A   N   b  firings | decode + fire = total | fire cycles per x
+STP    0   4   -     1    |    4 +   37 =   41  |
+EVP    0   4   1     1    |    4 +   12 =   16  | 12.0
+EVB    0   4   4     1    |    4 +   36 =   40  | 9.0
+STP    1  10   -     1    |    4 +   37 =   41  |
+EVP    1  10   1     1    |    4 +   18 =   22  | 18.0
+EVB    1  10   1     1    |    4 +   18 =   22  | 18.0
+EVB    1  10   4     1    |    4 +   60 =   64  | 15.0
+EVB    1  10   8     1    |    4 +  116 =  120  | 14.5
+RST    -   -   -     1    |    4 +    4 =    8  |
+EVP: 2 instructions, 30 fire cycles total, 15.0 avg per EVP
+EVB: 4 instructions, 17 x values, 230 fire cycles total, 13.5 avg per x
+PEA test completed; outputs written to out.txt
+$finish called at time : 1053 ns : File "/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea/design_2/test_cycles/tb_cycles.v" Line 509
+## quit
+INFO: [Common 17-206] Exiting xsim at Sat Dec  5 13:55:00 2026...

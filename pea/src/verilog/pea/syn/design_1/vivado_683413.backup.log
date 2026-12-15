@@ -1,0 +1,728 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Mon Dec 14 04:21:58 2026
+# Process ID         : 683413
+# Current directory  : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/syn/design_1
+# Command line       : vivado -mode batch -source pea_syn.tcl
+# Log file           : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/syn/design_1/vivado.log
+# Journal file       : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/syn/design_1/vivado.jou
+# Running On         : compute11.eng.umd.edu
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
+# CPU Frequency      : 2300.000 MHz
+# CPU Physical cores : 36
+# CPU Logical cores  : 72
+# Host memory        : 200670 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 204965 MB
+# Available Virtual  : 194766 MB
+#-----------------------------------------------------------
+source pea_syn.tcl
+# set demoDir [file normalize [file dirname [info script]]]
+# set srcDir  [file normalize $demoDir/../../design_1]
+# set topName pea_invoke_top_module_FSM_1
+# set part    xczu5ev-fbvb900-2-i
+# proc create_report { reportName command } {
+#   set status "."
+#   append status $reportName ".fail"
+#   if { [file exists $status] } {
+#     eval file delete [glob $status]
+#   }
+#   send_msg_id runtcl-4 info "Executing : $command"
+#   set retval [eval catch { $command } msg]
+#   if { $retval != 0 } {
+#     set fp [open $status w]
+#     close $fp
+#     send_msg_id runtcl-5 warning "$msg"
+#   }
+# }
+# set_param chipscope.maxJobs 6
+# set_msg_config -id {Synth 8-256} -limit 10000
+# set_msg_config -id {Synth 8-638} -limit 10000
+# create_project -in_memory -part $part
+# set_param project.singleFileAddWarning.threshold 0
+# set_param project.compositeFile.enableAutoGeneration 0
+# set_param synth.vivado.isSynthRun true
+# set_property webtalk.parent_dir $demoDir/demo.cache/wt [current_project]
+# set_property parent.project_path $demoDir/demo.xpr [current_project]
+# set_property default_lib xil_defaultlib [current_project]
+# set_property target_language Verilog [current_project]
+# set_property ip_output_repo $demoDir/demo.cache/ip [current_project]
+# set_property ip_cache_permissions {read write} [current_project]
+# read_verilog -library xil_defaultlib [list \
+#     $srcDir/single_port_ram.v \
+#     $srcDir/stp_load_FSM_3.v \
+#     $srcDir/eval_FSM_3.v \
+#     $srcDir/pea_firing_state_FSM_2.v \
+#     $srcDir/pea_invoke_top_FSM_1.v \
+# ]
+# foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
+#   set_property used_in_implementation false $dcp
+# }
+# read_xdc $demoDir/pea.xdc
+# set_property used_in_implementation false [get_files $demoDir/pea.xdc]
+# set_param ips.enableIPCacheLiteLoad 1
+# close [open __synthesis_is_running__ w]
+# synth_design -top $topName -part $part
+Command: synth_design -top pea_invoke_top_module_FSM_1 -part xczu5ev-fbvb900-2-i
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu5ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu5ev'
+INFO: [Device 21-403] Loading part xczu5ev-fbvb900-2-i
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 683477
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2616.520 ; gain = 139.070 ; free physical = 170065 ; free virtual = 184050
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'pea_invoke_top_module_FSM_1' [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/design_1/pea_invoke_top_FSM_1.v:3]
+INFO: [Synth 8-6157] synthesizing module 'pea_firing_state_FSM2' [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/design_1/pea_firing_state_FSM_2.v:77]
+	Parameter DATA_WIDTH bound to: 16 - type: integer 
+	Parameter RESULT_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'single_port_ram' [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/design_1/single_port_ram.v:60]
+	Parameter SIZE bound to: 8 - type: integer 
+	Parameter COEFFICIENTS bound to: 11 - type: integer 
+	Parameter WIDTH bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'single_port_ram' (0#1) [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/design_1/single_port_ram.v:60]
+INFO: [Synth 8-6157] synthesizing module 'stp_load_FSM_3' [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/design_1/stp_load_FSM_3.v:3]
+	Parameter WIDTH bound to: 16 - type: integer 
+INFO: [Synth 8-226] default block is never used [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/design_1/stp_load_FSM_3.v:32]
+INFO: [Synth 8-226] default block is never used [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/design_1/stp_load_FSM_3.v:69]
+INFO: [Synth 8-6155] done synthesizing module 'stp_load_FSM_3' (0#1) [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/design_1/stp_load_FSM_3.v:3]
+INFO: [Synth 8-6157] synthesizing module 'eval_FSM_3' [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/design_1/eval_FSM_3.v:3]
+	Parameter WIDTH bound to: 16 - type: integer 
+	Parameter RESULT_WIDTH bound to: 32 - type: integer 
+	Parameter NUM_COEFFS bound to: 11 - type: integer 
+INFO: [Synth 8-226] default block is never used [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/design_1/eval_FSM_3.v:57]
+INFO: [Synth 8-6155] done synthesizing module 'eval_FSM_3' (0#1) [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/design_1/eval_FSM_3.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pea_firing_state_FSM2' (0#1) [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/design_1/pea_firing_state_FSM_2.v:77]
+INFO: [Synth 8-6155] done synthesizing module 'pea_invoke_top_module_FSM_1' (0#1) [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/design_1/pea_invoke_top_FSM_1.v:3]
+WARNING: [Synth 8-6014] Unused sequential element inst_b_reg was removed.  [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/design_1/pea_firing_state_FSM_2.v:316]
+WARNING: [Synth 8-7129] Port ctrl_in[11] in module pea_firing_state_FSM2 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2705.488 ; gain = 228.039 ; free physical = 169948 ; free virtual = 183935
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2705.488 ; gain = 228.039 ; free physical = 169958 ; free virtual = 183945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2705.488 ; gain = 228.039 ; free physical = 169958 ; free virtual = 183945
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2705.488 ; gain = 0.000 ; free physical = 169958 ; free virtual = 183945
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/syn/design_1/pea.xdc]
+Finished Parsing XDC File [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/syn/design_1/pea.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2820.953 ; gain = 0.000 ; free physical = 169938 ; free virtual = 183924
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2820.988 ; gain = 0.000 ; free physical = 169938 ; free virtual = 183925
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 2820.988 ; gain = 343.539 ; free physical = 169989 ; free virtual = 183976
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu5ev-fbvb900-2-i
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 2828.957 ; gain = 351.508 ; free physical = 169989 ; free virtual = 183976
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 2828.957 ; gain = 351.508 ; free physical = 169989 ; free virtual = 183976
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'stp_load_FSM_3'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'eval_FSM_3'
+INFO: [Synth 8-802] inferred FSM for state register 'state_module_reg' in module 'pea_firing_state_FSM2'
+INFO: [Synth 8-802] inferred FSM for state register 'state_module_reg' in module 'pea_invoke_top_module_FSM_1'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+              STATE_IDLE |                             0001 |                               00
+              STATE_READ |                             0010 |                               01
+             STATE_WRITE |                             0100 |                               11
+              STATE_DONE |                             1000 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'stp_load_FSM_3'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+              STATE_IDLE |                         00000001 |                              000
+              STATE_READ |                         00000010 |                              001
+             STATE_LATCH |                         00000100 |                              110
+           STATE_STAGE_1 |                         00001000 |                              010
+           STATE_STAGE_2 |                         00010000 |                              011
+           STATE_STAGE_3 |                         00100000 |                              100
+           STATE_STAGE_4 |                         01000000 |                              101
+              STATE_DONE |                         10000000 |                              111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'eval_FSM_3'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+             STATE_START |                             0000 |                             0000
+        STATE_SETUP_READ |                             0001 |                             0001
+      STATE_SETUP_DECODE |                             0010 |                             1100
+             STATE_DRAIN |                             0011 |                             1101
+    STATE_MODE_STP_START |                             0100 |                             0010
+     STATE_MODE_STP_WAIT |                             0101 |                             0011
+    STATE_MODE_EVP_START |                             0110 |                             0100
+     STATE_MODE_EVP_WAIT |                             0111 |                             0101
+    STATE_MODE_EVB_START |                             1000 |                             0110
+     STATE_MODE_EVB_WAIT |                             1001 |                             0111
+         STATE_WRITE_OUT |                             1010 |                             1010
+    STATE_MODE_RST_START |                             1011 |                             1000
+     STATE_MODE_RST_WAIT |                             1100 |                             1001
+               STATE_END |                             1101 |                             1011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_module_reg' using encoding 'sequential' in module 'pea_firing_state_FSM2'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+              STATE_IDLE |                               00 |                               00
+      STATE_FIRING_START |                               01 |                               01
+       STATE_FIRING_WAIT |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_module_reg' using encoding 'sequential' in module 'pea_invoke_top_module_FSM_1'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2828.957 ; gain = 351.508 ; free physical = 169996 ; free virtual = 183985
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 5     
+	   2 Input    8 Bit       Adders := 2     
+	   2 Input    5 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 14    
+	               16 Bit    Registers := 90    
+	                8 Bit    Registers := 3     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 3     
+	                3 Bit    Registers := 2     
+	                1 Bit    Registers := 1     
++---Multipliers : 
+	              32x32  Multipliers := 6     
+	              16x32  Multipliers := 1     
++---Muxes : 
+	   2 Input  176 Bit        Muxes := 1     
+	   8 Input   32 Bit        Muxes := 1     
+	   8 Input   16 Bit        Muxes := 1     
+	   8 Input    8 Bit        Muxes := 4     
+	   2 Input    8 Bit        Muxes := 7     
+	   4 Input    8 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 2     
+	   4 Input    5 Bit        Muxes := 1     
+	   8 Input    5 Bit        Muxes := 1     
+	   4 Input    4 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 2     
+	  33 Input    4 Bit        Muxes := 1     
+	   4 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 1     
+	   8 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 3     
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 268   
+	   4 Input    1 Bit        Muxes := 2     
+	   5 Input    1 Bit        Muxes := 1     
+	  11 Input    1 Bit        Muxes := 6     
+	   8 Input    1 Bit        Muxes := 5     
+	   3 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1248 (col length:96)
+BRAMs: 288 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/x20, operation Mode is: A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x20 is absorbed into DSP fsm2_inst/EVAL_FSM3/x20.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/h21, operation Mode is: A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h21 is absorbed into DSP fsm2_inst/EVAL_FSM3/h21.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h21 is absorbed into DSP fsm2_inst/EVAL_FSM3/h21.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/h21, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h21 is absorbed into DSP fsm2_inst/EVAL_FSM3/h21.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h21 is absorbed into DSP fsm2_inst/EVAL_FSM3/h21.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/p40, operation Mode is: C+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/p40 is absorbed into DSP fsm2_inst/EVAL_FSM3/p40.
+DSP Report: operator fsm2_inst/EVAL_FSM3/p41 is absorbed into DSP fsm2_inst/EVAL_FSM3/p40.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/x40, operation Mode is: A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x40 is absorbed into DSP fsm2_inst/EVAL_FSM3/x40.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x40 is absorbed into DSP fsm2_inst/EVAL_FSM3/x40.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/x40, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x40 is absorbed into DSP fsm2_inst/EVAL_FSM3/x40.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x40 is absorbed into DSP fsm2_inst/EVAL_FSM3/x40.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/x40, operation Mode is: A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x40 is absorbed into DSP fsm2_inst/EVAL_FSM3/x40.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x40 is absorbed into DSP fsm2_inst/EVAL_FSM3/x40.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/x40, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x40 is absorbed into DSP fsm2_inst/EVAL_FSM3/x40.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x40 is absorbed into DSP fsm2_inst/EVAL_FSM3/x40.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/x80, operation Mode is: A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x80 is absorbed into DSP fsm2_inst/EVAL_FSM3/x80.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x80 is absorbed into DSP fsm2_inst/EVAL_FSM3/x80.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/x80, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x80 is absorbed into DSP fsm2_inst/EVAL_FSM3/x80.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x80 is absorbed into DSP fsm2_inst/EVAL_FSM3/x80.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/x80, operation Mode is: A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x80 is absorbed into DSP fsm2_inst/EVAL_FSM3/x80.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x80 is absorbed into DSP fsm2_inst/EVAL_FSM3/x80.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/x80, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x80 is absorbed into DSP fsm2_inst/EVAL_FSM3/x80.
+DSP Report: operator fsm2_inst/EVAL_FSM3/x80 is absorbed into DSP fsm2_inst/EVAL_FSM3/x80.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/result_out1, operation Mode is: A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/result_out1 is absorbed into DSP fsm2_inst/EVAL_FSM3/result_out1.
+DSP Report: operator fsm2_inst/EVAL_FSM3/result_out1 is absorbed into DSP fsm2_inst/EVAL_FSM3/result_out1.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/result_out1, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/result_out1 is absorbed into DSP fsm2_inst/EVAL_FSM3/result_out1.
+DSP Report: operator fsm2_inst/EVAL_FSM3/result_out1 is absorbed into DSP fsm2_inst/EVAL_FSM3/result_out1.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/result_out1, operation Mode is: A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/result_out1 is absorbed into DSP fsm2_inst/EVAL_FSM3/result_out1.
+DSP Report: operator fsm2_inst/EVAL_FSM3/result_out1 is absorbed into DSP fsm2_inst/EVAL_FSM3/result_out1.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/result_out1, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/result_out1 is absorbed into DSP fsm2_inst/EVAL_FSM3/result_out1.
+DSP Report: operator fsm2_inst/EVAL_FSM3/result_out1 is absorbed into DSP fsm2_inst/EVAL_FSM3/result_out1.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/p30, operation Mode is: C+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/p30 is absorbed into DSP fsm2_inst/EVAL_FSM3/p30.
+DSP Report: operator fsm2_inst/EVAL_FSM3/p31 is absorbed into DSP fsm2_inst/EVAL_FSM3/p30.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/h11, operation Mode is: A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h11 is absorbed into DSP fsm2_inst/EVAL_FSM3/h11.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h11 is absorbed into DSP fsm2_inst/EVAL_FSM3/h11.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/h11, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h11 is absorbed into DSP fsm2_inst/EVAL_FSM3/h11.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h11 is absorbed into DSP fsm2_inst/EVAL_FSM3/h11.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/h11, operation Mode is: A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h11 is absorbed into DSP fsm2_inst/EVAL_FSM3/h11.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h11 is absorbed into DSP fsm2_inst/EVAL_FSM3/h11.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/h11, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h11 is absorbed into DSP fsm2_inst/EVAL_FSM3/h11.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h11 is absorbed into DSP fsm2_inst/EVAL_FSM3/h11.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/p20, operation Mode is: C+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/p20 is absorbed into DSP fsm2_inst/EVAL_FSM3/p20.
+DSP Report: operator fsm2_inst/EVAL_FSM3/p21 is absorbed into DSP fsm2_inst/EVAL_FSM3/p20.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/f01, operation Mode is: A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/f01 is absorbed into DSP fsm2_inst/EVAL_FSM3/f01.
+DSP Report: operator fsm2_inst/EVAL_FSM3/f01 is absorbed into DSP fsm2_inst/EVAL_FSM3/f01.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/f01, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/f01 is absorbed into DSP fsm2_inst/EVAL_FSM3/f01.
+DSP Report: operator fsm2_inst/EVAL_FSM3/f01 is absorbed into DSP fsm2_inst/EVAL_FSM3/f01.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/f01, operation Mode is: A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/f01 is absorbed into DSP fsm2_inst/EVAL_FSM3/f01.
+DSP Report: operator fsm2_inst/EVAL_FSM3/f01 is absorbed into DSP fsm2_inst/EVAL_FSM3/f01.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/f01, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/f01 is absorbed into DSP fsm2_inst/EVAL_FSM3/f01.
+DSP Report: operator fsm2_inst/EVAL_FSM3/f01 is absorbed into DSP fsm2_inst/EVAL_FSM3/f01.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/p10, operation Mode is: C+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/p10 is absorbed into DSP fsm2_inst/EVAL_FSM3/p10.
+DSP Report: operator fsm2_inst/EVAL_FSM3/p11 is absorbed into DSP fsm2_inst/EVAL_FSM3/p10.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/h01, operation Mode is: A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h01 is absorbed into DSP fsm2_inst/EVAL_FSM3/h01.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h01 is absorbed into DSP fsm2_inst/EVAL_FSM3/h01.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/h01, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h01 is absorbed into DSP fsm2_inst/EVAL_FSM3/h01.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h01 is absorbed into DSP fsm2_inst/EVAL_FSM3/h01.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/h01, operation Mode is: A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h01 is absorbed into DSP fsm2_inst/EVAL_FSM3/h01.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h01 is absorbed into DSP fsm2_inst/EVAL_FSM3/h01.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/h01, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h01 is absorbed into DSP fsm2_inst/EVAL_FSM3/h01.
+DSP Report: operator fsm2_inst/EVAL_FSM3/h01 is absorbed into DSP fsm2_inst/EVAL_FSM3/h01.
+DSP Report: Generating DSP fsm2_inst/EVAL_FSM3/p00, operation Mode is: C+A*B.
+DSP Report: operator fsm2_inst/EVAL_FSM3/p00 is absorbed into DSP fsm2_inst/EVAL_FSM3/p00.
+DSP Report: operator fsm2_inst/EVAL_FSM3/p01 is absorbed into DSP fsm2_inst/EVAL_FSM3/p00.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[47]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[46]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[45]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[44]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[43]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[42]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[41]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[40]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[39]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[38]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[37]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[36]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[35]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[34]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[33]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[32]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[31]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[30]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[29]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[28]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[27]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[26]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[25]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[24]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[23]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[22]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[21]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[20]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[19]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[18]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[17]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[16]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[15]) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[47]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[46]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[45]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[44]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[43]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[42]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[41]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[40]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[39]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[38]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[37]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[36]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[35]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[34]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[33]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[32]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[31]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[30]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[29]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[28]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[27]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[26]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[25]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[24]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[23]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[22]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[21]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[20]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[19]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[18]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[17]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[16]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[15]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[14]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[13]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[12]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[11]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[10]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[9]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[8]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[7]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[6]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[5]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[4]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[3]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[2]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[1]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[0]__0) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[47]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[46]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[45]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[44]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[43]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[42]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[41]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[40]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[39]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[38]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[37]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[36]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[35]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[34]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[33]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[32]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[31]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[30]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+WARNING: [Synth 8-3332] Sequential element (fsm2_inst/EVAL_FSM3/x4_reg[29]__1) is unused and will be removed from module pea_invoke_top_module_FSM_1.
+INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 2828.957 ; gain = 351.508 ; free physical = 169970 ; free virtual = 183971
+---------------------------------------------------------------------------------
+ Sort Area is  fsm2_inst/EVAL_FSM3/f01_11 : 0 0 : 3101 5754 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/f01_11 : 0 1 : 2653 5754 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/h01_5 : 0 0 : 3101 5754 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/h01_5 : 0 1 : 2653 5754 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/h11_f : 0 0 : 3101 5754 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/h11_f : 0 1 : 2653 5754 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/result_out1_19 : 0 0 : 3101 5754 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/result_out1_19 : 0 1 : 2653 5754 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/x40_b : 0 0 : 3101 5754 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/x40_b : 0 1 : 2653 5754 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/x80_13 : 0 0 : 3101 5754 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/x80_13 : 0 1 : 2653 5754 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/h21_16 : 0 0 : 2759 5302 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/h21_16 : 0 1 : 2543 5302 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/f01_12 : 0 0 : 2634 5119 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/f01_12 : 0 1 : 2485 5119 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/h01_8 : 0 0 : 2634 5119 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/h01_8 : 0 1 : 2485 5119 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/h11_10 : 0 0 : 2634 5119 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/h11_10 : 0 1 : 2485 5119 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/result_out1_1a : 0 0 : 2634 5119 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/result_out1_1a : 0 1 : 2485 5119 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/x40_c : 0 0 : 2634 5119 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/x40_c : 0 1 : 2485 5119 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/x80_14 : 0 0 : 2634 5119 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/x80_14 : 0 1 : 2485 5119 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/p00_0 : 0 0 : 2050 2050 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/p10_4 : 0 0 : 2050 2050 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/p20_d : 0 0 : 2050 2050 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/p30_e : 0 0 : 2050 2050 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/p40_15 : 0 0 : 2050 2050 : Used 1 time 0
+ Sort Area is  fsm2_inst/EVAL_FSM3/x20_2 : 0 0 : 1937 1937 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++----------------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name                 | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++----------------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|eval_FSM_3                  | A*B            | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B            | 18     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | (PCIN>>17)+A*B | 16     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|eval_FSM_3                  | C+A*B          | 16     | 16     | 16     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B            | 18     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | (PCIN>>17)+A*B | 15     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | (PCIN>>17)+A*B | 18     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B            | 18     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | (PCIN>>17)+A*B | 15     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | (PCIN>>17)+A*B | 18     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B            | 18     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | (PCIN>>17)+A*B | 15     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | (PCIN>>17)+A*B | 18     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|eval_FSM_3                  | C+A*B          | 16     | 16     | 16     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B            | 18     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | (PCIN>>17)+A*B | 15     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | (PCIN>>17)+A*B | 18     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|eval_FSM_3                  | C+A*B          | 16     | 16     | 16     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B            | 18     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | (PCIN>>17)+A*B | 15     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | (PCIN>>17)+A*B | 18     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|eval_FSM_3                  | C+A*B          | 16     | 16     | 16     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B            | 18     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | (PCIN>>17)+A*B | 15     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | (PCIN>>17)+A*B | 18     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|eval_FSM_3                  | C+A*B          | 16     | 16     | 16     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
++----------------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 3456.598 ; gain = 979.148 ; free physical = 169424 ; free virtual = 183425
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:34 ; elapsed = 00:00:36 . Memory (MB): peak = 3514.434 ; gain = 1036.984 ; free physical = 169375 ; free virtual = 183377
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:35 ; elapsed = 00:00:38 . Memory (MB): peak = 3514.434 ; gain = 1036.984 ; free physical = 169378 ; free virtual = 183380
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:39 ; elapsed = 00:00:42 . Memory (MB): peak = 3669.246 ; gain = 1191.797 ; free physical = 169243 ; free virtual = 183245
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:39 ; elapsed = 00:00:42 . Memory (MB): peak = 3669.246 ; gain = 1191.797 ; free physical = 169243 ; free virtual = 183245
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:40 ; elapsed = 00:00:42 . Memory (MB): peak = 3669.246 ; gain = 1191.797 ; free physical = 169244 ; free virtual = 183246
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:40 ; elapsed = 00:00:42 . Memory (MB): peak = 3669.246 ; gain = 1191.797 ; free physical = 169244 ; free virtual = 183246
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:40 ; elapsed = 00:00:42 . Memory (MB): peak = 3669.246 ; gain = 1191.797 ; free physical = 169247 ; free virtual = 183248
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:40 ; elapsed = 00:00:42 . Memory (MB): peak = 3669.246 ; gain = 1191.797 ; free physical = 169247 ; free virtual = 183248
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++----------------------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name                 | DSP Mapping     | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++----------------------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|eval_FSM_3                  | (A*B)'          | 30     | 18     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|pea_invoke_top_module_FSM_1 | A*B             | 17     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | PCIN>>17+A*B    | 30     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|eval_FSM_3                  | (C+A*B)'        | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|pea_invoke_top_module_FSM_1 | (A*B)'          | 17     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|pea_invoke_top_module_FSM_1 | A*B             | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | (PCIN>>17+A*B)' | 17     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|pea_invoke_top_module_FSM_1 | (A*B)'          | 17     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|pea_invoke_top_module_FSM_1 | A*B             | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | (PCIN>>17+A*B)' | 17     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|pea_invoke_top_module_FSM_1 | A*B             | 17     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B             | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | PCIN>>17+A*B    | 0      | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|eval_FSM_3                  | (C+A*B)'        | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|pea_invoke_top_module_FSM_1 | A*B             | 17     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B             | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | PCIN>>17+A*B    | 0      | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|eval_FSM_3                  | (C+A*B)'        | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|pea_invoke_top_module_FSM_1 | A*B             | 17     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B             | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | PCIN>>17+A*B    | 0      | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|eval_FSM_3                  | (C+A*B)'        | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|pea_invoke_top_module_FSM_1 | A*B             | 17     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | A*B             | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|pea_invoke_top_module_FSM_1 | PCIN>>17+A*B    | 0      | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|eval_FSM_3                  | (C+A*B)'        | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
++----------------------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |BUFG            |     1|
+|2     |CARRY8          |    32|
+|3     |DSP_ALU         |    26|
+|4     |DSP_A_B_DATA    |    26|
+|5     |DSP_C_DATA      |    26|
+|7     |DSP_MULTIPLIER  |    26|
+|8     |DSP_M_DATA      |    26|
+|9     |DSP_OUTPUT      |    26|
+|11    |DSP_PREADD      |    26|
+|12    |DSP_PREADD_DATA |    26|
+|13    |LUT1            |     1|
+|14    |LUT2            |   355|
+|15    |LUT3            |   140|
+|16    |LUT4            |   235|
+|17    |LUT5            |    50|
+|18    |LUT6            |   473|
+|19    |FDCE            |   318|
+|20    |FDPE            |     3|
+|21    |FDRE            |  1408|
+|22    |IBUF            |    37|
+|23    |OBUF            |    68|
++------+----------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:40 ; elapsed = 00:00:42 . Memory (MB): peak = 3669.246 ; gain = 1191.797 ; free physical = 169247 ; free virtual = 183248
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 291 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:34 ; elapsed = 00:00:37 . Memory (MB): peak = 3669.246 ; gain = 1076.297 ; free physical = 169247 ; free virtual = 183248
+Synthesis Optimization Complete : Time (s): cpu = 00:00:40 ; elapsed = 00:00:43 . Memory (MB): peak = 3669.246 ; gain = 1191.797 ; free physical = 169247 ; free virtual = 183248
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3669.246 ; gain = 0.000 ; free physical = 169411 ; free virtual = 183412
+INFO: [Netlist 29-17] Analyzing 96 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3669.246 ; gain = 0.000 ; free physical = 169413 ; free virtual = 183414
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 64 instances were transformed.
+  BUFG => BUFGCE: 1 instance 
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 26 instances
+  IBUF => IBUF (IBUFCTRL, INBUF): 37 instances
+
+Synth Design complete | Checksum: b39eeb18
+INFO: [Common 17-83] Releasing license: Synthesis
+37 Infos, 103 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:51 ; elapsed = 00:00:52 . Memory (MB): peak = 3669.246 ; gain = 2161.484 ; free physical = 169417 ; free virtual = 183418
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 3203.840; main = 3060.659; forked = 347.557
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4556.539; main = 3651.590; forked = 959.102
+# set_param constraints.enableBinaryConstraints false
+# write_checkpoint -force -noxdef pea.dcp
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3675.598 ; gain = 0.000 ; free physical = 169402 ; free virtual = 183403
+INFO: [Common 17-1381] The checkpoint '/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea/syn/design_1/pea.dcp' has been generated.
+# write_verilog -force pea_syn_netlist.v
+# create_report "synth_1_synth_report_utilization_0" "report_utilization -file pea_utilization_synth.rpt -pb pea_utilization_synth.pb"
+INFO: [runtcl-4] Executing : report_utilization -file pea_utilization_synth.rpt -pb pea_utilization_synth.pb
+# report_timing_summary -max_paths 10 -file pea_timing_synth.rpt
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Temperature grade: I, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+report_timing_summary: Time (s): cpu = 00:00:24 ; elapsed = 00:00:23 . Memory (MB): peak = 4455.371 ; gain = 779.773 ; free physical = 168828 ; free virtual = 182834
+# file delete __synthesis_is_running__
+# close [open __synthesis_is_complete__ w]
+# report_power -file pea_power.rpt
+Command: report_power -file pea_power.rpt
+WARNING: [Power 33-232] No user defined clocks were found in the design! Power estimation will be inaccurate until this is corrected.
+Resolution: Please specify clocks using create_clock/create_generated_clock for sequential elements. For pure combinatorial circuits, please specify a virtual clock, otherwise the vectorless estimation might be inaccurate
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+0 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+report_power: Time (s): cpu = 00:00:07 ; elapsed = 00:00:06 . Memory (MB): peak = 4566.668 ; gain = 111.297 ; free physical = 168492 ; free virtual = 182499
+# exit
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 14 04:23:24 2026...

@@ -1,0 +1,21 @@
+Vivado Simulator v2025.1.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /dept/enee/software/xilinx/2025.1/Vivado/bin/unwrapped/lnx64.o/xelab tb_signed -debug typical -s top 
+Multi-threading is on. Using 70 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.fifo(buffer_size=64,width=16)
+Compiling module work.fifo(buffer_size=64,width=32)
+Compiling module work.pea_plus_enable(buffer_size_out=...
+Compiling module work.single_port_ram_default
+Compiling module work.load_cv_FSM_3
+Compiling module work.eval_FSM_3_default
+Compiling module work.firing_state_FSM2
+Compiling module work.pea_plus_invoke_top_module_1
+Compiling module work.tb_signed
+Built simulation snapshot top

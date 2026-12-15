@@ -1,0 +1,70 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu Dec 10 15:58:24 2026
+# Process ID         : 2218117
+# Current directory  : /afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea_plus/design_1/test_smu_basic
+# Command line       : xsim -mode tcl -source {xsim.dir/top/xsim_script.tcl}
+# Log file           : /afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea_plus/design_1/test_smu_basic/xsim.log
+# Journal file       : /afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea_plus/design_1/test_smu_basic/xsim.jou
+# Running On         : compute11.eng.umd.edu
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
+# CPU Frequency      : 1000.001 MHz
+# CPU Physical cores : 36
+# CPU Logical cores  : 72
+# Host memory        : 200670 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 204965 MB
+# Available Virtual  : 197548 MB
+#-----------------------------------------------------------
+source xsim.dir/top/xsim_script.tcl
+# xsim {top} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## run all
+Loaded 13 instructions and 14 data tokens
+t=62000 firing 0: mode=SETUP N=0 ctrl_pop=13 data_pop=14
+t=72000 firing 1: mode=  STP N=2 ctrl_pop=12 data_pop=14
+t=94000 firing 2: mode=SETUP N=2 ctrl_pop=12 data_pop=11
+t=104000 firing 3: mode=  SMU N=1 ctrl_pop=11 data_pop=11
+  t=125000 output -> result: 17 status: 0
+t=128000 firing 4: mode=SETUP N=1 ctrl_pop=11 data_pop=10
+t=138000 firing 5: mode=  SMU N=0 ctrl_pop=10 data_pop=10
+  t=159000 output -> result: 0 status: 0
+t=162000 firing 6: mode=SETUP N=0 ctrl_pop=10 data_pop=9
+t=172000 firing 7: mode=  SMU N=2 ctrl_pop=9 data_pop=9
+  t=193000 output -> result: 34 status: 0
+t=196000 firing 8: mode=SETUP N=2 ctrl_pop=9 data_pop=8
+t=206000 firing 9: mode=  SMU N=15 ctrl_pop=8 data_pop=8
+  t=227000 output -> result: 2159 status: 0
+t=230000 firing 10: mode=SETUP N=15 ctrl_pop=8 data_pop=7
+t=240000 firing 11: mode=  SMU N=15 ctrl_pop=7 data_pop=7
+  t=261000 output -> result: -17 status: 0
+t=264000 firing 12: mode=SETUP N=15 ctrl_pop=7 data_pop=6
+t=274000 firing 13: mode=  SMU N=0 ctrl_pop=6 data_pop=6
+  t=295000 output -> result: -2176 status: 0
+t=298000 firing 14: mode=SETUP N=0 ctrl_pop=6 data_pop=5
+t=308000 firing 15: mode=  SMU N=11 ctrl_pop=5 data_pop=5
+  t=329000 output -> result: -110 status: 0
+t=332000 firing 16: mode=SETUP N=11 ctrl_pop=5 data_pop=4
+t=342000 firing 17: mode=  EVP N=0 ctrl_pop=4 data_pop=4
+  t=363000 output -> result: 17 status: 0
+t=366000 firing 18: mode=SETUP N=0 ctrl_pop=4 data_pop=3
+t=376000 firing 19: mode=  SMU N=3 ctrl_pop=3 data_pop=3
+  t=397000 output -> result: 3 status: 0
+t=400000 firing 20: mode=SETUP N=3 ctrl_pop=3 data_pop=2
+t=410000 firing 21: mode=  SMU N=3 ctrl_pop=2 data_pop=2
+  t=417000 output -> result: 0 status: 1
+t=420000 firing 22: mode=SETUP N=3 ctrl_pop=2 data_pop=1
+t=430000 firing 23: mode=  RST N=0 ctrl_pop=1 data_pop=1
+t=440000 firing 24: mode=SETUP N=0 ctrl_pop=1 data_pop=1
+t=450000 firing 25: mode=  SMU N=2 ctrl_pop=0 data_pop=1
+  t=457000 output -> result: 0 status: 1
+Done: 26 firings, 11 outputs
+$finish called at time : 460 ns : File "/afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea_plus/design_1/test_smu_basic/tb_pea.v" Line 361
+## quit
+INFO: [Common 17-206] Exiting xsim at Thu Dec 10 15:58:28 2026...

@@ -1,0 +1,8 @@
+Tests started on: Thu Dec  3 14:46:33 EST 2026
+-----------------------------------------------------
+Test result for:
+/afs/glue.umd.edu/home/glue/m/t/mtewey1/home/enee408c/team3/test/test_c/test_pea/test01
+-----------------------------------------------------
+Error comparison result for: 
+/afs/glue.umd.edu/home/glue/m/t/mtewey1/home/enee408c/team3/test/test_c/test_pea/test01
+Tests completed on: Thu Dec  3 14:46:34 EST 2026

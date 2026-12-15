@@ -1,0 +1,50 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Mon Dec 14 02:53:29 2026
+# Process ID         : 1156343
+# Current directory  : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_1/test_bench_scalar
+# Command line       : xsim -mode tcl -source {xsim.dir/top/xsim_script.tcl}
+# Log file           : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_1/test_bench_scalar/xsim.log
+# Journal file       : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_1/test_bench_scalar/xsim.jou
+# Running On         : compute10.eng.umd.edu
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
+# CPU Frequency      : 999.997 MHz
+# CPU Physical cores : 36
+# CPU Logical cores  : 72
+# Host memory        : 200670 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 204965 MB
+# Available Virtual  : 192556 MB
+#-----------------------------------------------------------
+source xsim.dir/top/xsim_script.tcl
+# xsim {top} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## run all
+Loaded 46 instructions and 99 data tokens
+PEA+ design_1 benchmark
+instructions        46
+data tokens         99
+firings             92
+outputs             33
+busy cycles         731  (sum of invoke -> firing_complete)
+end-to-end cycles   822  (first invoke -> last firing_complete)
+simulated time      first invoke at 299 ns, last firing_complete at 1943 ns
+elapsed sim time    1644 ns = 822 cycles x 2 ns testbench clock
+cycles per output   24.91
+busy cycles by mode (firings):
+  decode 184 (46)
+  STP    176 (11)
+  EVP    363 (33)
+  EVB    0 (0)
+  RST    8 (2)
+  CCV    0 (0)
+  SMU    0 (0)
+$finish called at time : 1944 ns : File "/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_1/test_bench_scalar/tb_bench.v" Line 441
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Dec 14 02:53:32 2026...

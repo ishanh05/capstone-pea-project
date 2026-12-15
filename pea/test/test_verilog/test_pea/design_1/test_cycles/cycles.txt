@@ -1,0 +1,13 @@
+PEA design_1 cycle counts (invoke -> firing_complete, per instruction)
+instr  A   N   b  firings | decode + fire = total | fire cycles per x
+STP    0   4   -     1    |    4 +   14 =   18  |
+EVP    0   4   1     1    |    4 +   11 =   15  | 11.0
+EVB    0   4   4     4    |    4 +   44 =   48  | 11.0
+STP    1  10   -     1    |    4 +   26 =   30  |
+EVP    1  10   1     1    |    4 +   11 =   15  | 11.0
+EVB    1  10   1     1    |    4 +   11 =   15  | 11.0
+EVB    1  10   4     4    |    4 +   44 =   48  | 11.0
+EVB    1  10   8     8    |    4 +   88 =   92  | 11.0
+RST    -   -   -     1    |    4 +    4 =    8  |
+EVP: 2 instructions, 22 fire cycles total, 11.0 avg per EVP
+EVB: 4 instructions, 17 x values, 187 fire cycles total, 11.0 avg per x

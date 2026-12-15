@@ -1,0 +1,1 @@
+Basic smoke test: one STP, EVP, EVB (b=1) and RST at address 3.

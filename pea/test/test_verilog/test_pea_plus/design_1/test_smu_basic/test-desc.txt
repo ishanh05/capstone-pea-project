@@ -1,0 +1,1 @@
+SMU on p(x) = 1 + 2x + 3x^2: s = 1, 0, 2, 127, -1, -128, negative x, x = 0; EVP afterwards shows the CV is unchanged; SMU on an undeclared CV and after RST report status 1.

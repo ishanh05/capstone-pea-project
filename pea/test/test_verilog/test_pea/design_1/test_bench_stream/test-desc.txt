@@ -1,0 +1,1 @@
+Benchmark workload 'stream' (block evaluation): one polynomial for every N from 0 to 10 in order, each followed by two EVB with b = 31. Runs as N = 0..7 at A = 0..7, RST, then N = 8..10 at A = 0..2, RST. 682 evaluations. Cycle counts are written to bench.txt; results go to out.txt as usual.

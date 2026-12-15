@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -e # Stops the script immediately if any command fails
+
+cd "$(dirname "$(readlink -f "$0")")"
+echo "Locating LIDE-C framework paths..."
+INC_FLAGS=$(find $UXLIDEC/src -type d | sed 's/^/-I/')
+INC_FLAGS="$INC_FLAGS -I../../../src/c/pea_plus"
+
+echo "Locating framework source files..."
+# Dynamically find the required LIDE-C framework C files instead of using a pre-built library
+LIDE_SOURCES=$(find $UXLIDEC/src -type f \( -name "lide_c_fifo.c" -o -name "lide_c_util.c" -o -name "lide_c_file_source.c" -o -name "lide_c_file_sink.c" \))
+
+echo "Compiling driver and PEA actor..."
+# Compile everything together with the math library (-lm)
+gcc -Wall -O $INC_FLAGS driver.c ../../../src/c/pea_plus/lide_c_pea.c $LIDE_SOURCES -lm -o driver.exe
+
+echo "Compilation complete. Executable generated as driver.exe"

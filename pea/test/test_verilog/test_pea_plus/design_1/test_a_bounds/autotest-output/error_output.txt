@@ -1,0 +1,9 @@
+Invalid PEA A value: 9
+Invalid PEA A value: -1
+Invalid PEA A value: 8
+Invalid PEA+ A value: 9
+Invalid PEA+ A value: -1
+Invalid PEA A value: 8
+Invalid PEA A value: -1
+A must be in range 0..7: 9
+Error on line 11

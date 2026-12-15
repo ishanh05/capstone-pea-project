@@ -1,0 +1,15 @@
+Invalid PEA A value: -1
+Invalid PEA A value: 8
+Incorrect number of values for STP
+Error on line 3
+Incorrect number of values for STP
+Error on line 4
+Invalid PEA A value: -1
+Invalid PEA A value: 8
+Invalid PEA A value: -1
+Invalid PEA A value: 8
+b cannot be represented in the instruction: -1
+Error on line 13
+Invalid PEA b value: 32
+Incorrect number of values for EVB
+Error on line 15

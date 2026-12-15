@@ -1,0 +1,9 @@
+Tests started on: Tue Dec  8 08:04:38 PM EST 2026
+-----------------------------------------------------
+Test result for:
+/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_1/test_ccv
+Files ../correct-output.txt and output.txt differ
+-----------------------------------------------------
+Error comparison result for: 
+/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_1/test_ccv
+Tests completed on: Tue Dec  8 08:04:45 PM EST 2026

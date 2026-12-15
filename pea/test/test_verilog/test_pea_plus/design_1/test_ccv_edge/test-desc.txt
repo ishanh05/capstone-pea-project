@@ -1,0 +1,1 @@
+CCV edge cases: i = 0 keeps the other coefficients, negative and max x, i > N ignored, i = 11 rejected silently, N tracks the latest STP (raise and lower), EVB after CCV, CCV on an uninitialized CV and after RST produce no output.

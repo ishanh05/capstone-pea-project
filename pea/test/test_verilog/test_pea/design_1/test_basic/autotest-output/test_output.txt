@@ -1,0 +1,9 @@
+Tests started on: Tue Dec  8 16:31:34 EST 2026
+-----------------------------------------------------
+Test result for:
+/afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea/design_1/test_basic
+Files ../correct-output.txt and output.txt differ
+-----------------------------------------------------
+Error comparison result for: 
+/afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea/design_1/test_basic
+Tests completed on: Tue Dec  8 16:31:41 EST 2026

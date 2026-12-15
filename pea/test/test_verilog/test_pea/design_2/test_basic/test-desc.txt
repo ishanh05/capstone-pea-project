@@ -1,0 +1,1 @@
+this tests the basic functionality of the pea. its four commands with a basic case for evb where b = 1.

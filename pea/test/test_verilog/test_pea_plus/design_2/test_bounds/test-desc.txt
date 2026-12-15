@@ -1,0 +1,1 @@
+this test if ccv and smu accept A, I, or s out of bounds

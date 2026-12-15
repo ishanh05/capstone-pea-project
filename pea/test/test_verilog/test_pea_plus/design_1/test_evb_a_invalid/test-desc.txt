@@ -1,0 +1,1 @@
+EVB at an address with no coefficients loaded (A=2, b=2): expect two status-1 (invalid A) outputs.

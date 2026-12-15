@@ -1,0 +1,14 @@
+A must be in range 0..7: -1
+Error on line 3
+A must be in range 0..7: 8
+Error on line 4
+I must fit in 8 bits: -1
+Error on line 5
+I must fit in 8 bits: 12
+Error on line 6
+Invalid PEA+ A value: -1
+Invalid PEA+ A value: 9
+s must be in range -128..127: -1000
+Error on line 10
+s must be in range -128..127: 500
+Error on line 11

@@ -1,0 +1,3 @@
+start time       299 ns   (first invoke)
+end time         1943 ns   (last firing_complete)
+testbench clock  2 ns

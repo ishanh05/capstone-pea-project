@@ -1,0 +1,1 @@
+"tb_smu" -debug "typical" -s "top" 

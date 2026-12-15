@@ -1,0 +1,9 @@
+Tests started on: Tue Dec  1 11:35:17 AM EST 2026
+-----------------------------------------------------
+Test result for:
+/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea/design_1/test_basic
+Files ../correct-output.txt and output.txt differ
+-----------------------------------------------------
+Error comparison result for: 
+/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea/design_1/test_basic
+Tests completed on: Tue Dec  1 11:35:29 AM EST 2026

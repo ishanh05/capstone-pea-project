@@ -1,0 +1,8 @@
+Tests started on: Fri Dec  4 01:16:49 EST 2026
+-----------------------------------------------------
+Test result for:
+/afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea_plus/design_2/test_basic
+-----------------------------------------------------
+Error comparison result for: 
+/afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea_plus/design_2/test_basic
+Tests completed on: Fri Dec  4 01:17:01 EST 2026

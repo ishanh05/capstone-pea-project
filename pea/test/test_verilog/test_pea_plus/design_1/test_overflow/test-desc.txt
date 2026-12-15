@@ -1,0 +1,1 @@
+32-bit result wraparound on EVP, plus assembler rejection of out-of-range 16-bit operands (70000) and EVP at an unloaded address.

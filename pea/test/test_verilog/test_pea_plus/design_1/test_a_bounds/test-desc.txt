@@ -1,0 +1,1 @@
+A outside 0..7 (8, 9, -1; bit 11 set) must give status 1 for EVP, EVB, SMU and STP instead of aliasing to CV 0/1/7, which are set up; the assembler rejects CCV with A = 9. Final EVPs show CVs 0, 1 and 7 unchanged.

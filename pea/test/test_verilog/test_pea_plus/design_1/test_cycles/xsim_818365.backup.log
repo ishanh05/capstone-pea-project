@@ -1,0 +1,96 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Tue Dec  8 20:13:42 2026
+# Process ID         : 818365
+# Current directory  : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_1/test_cycles
+# Command line       : xsim -mode tcl -source {xsim.dir/top/xsim_script.tcl}
+# Log file           : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_1/test_cycles/xsim.log
+# Journal file       : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_1/test_cycles/xsim.jou
+# Running On         : compute11.eng.umd.edu
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
+# CPU Frequency      : 1000.006 MHz
+# CPU Physical cores : 36
+# CPU Logical cores  : 72
+# Host memory        : 200670 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 204965 MB
+# Available Virtual  : 197462 MB
+#-----------------------------------------------------------
+source xsim.dir/top/xsim_script.tcl
+# xsim {top} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## run all
+PEA+ design_1 cycle counts (invoke -> firing_complete, per instruction)
+instr  A   N   b  firings | decode + fire = total | fire cycles per x
+Loaded 9 instructions and 35 data tokens
+t=96000 firing 0: mode=SETUP N=0 ctrl_pop=9 data_pop=35
+t=106000 firing 1: mode=  STP N=4 ctrl_pop=8 data_pop=35
+t=136000 firing 2: mode=SETUP N=4 ctrl_pop=8 data_pop=30
+STP    0   4   -     1    |    4 +   14 =   18  |
+t=146000 firing 3: mode=  EVP N=0 ctrl_pop=7 data_pop=30
+  t=167000 output -> result: 129 status: 0
+t=170000 firing 4: mode=SETUP N=0 ctrl_pop=7 data_pop=29
+EVP    0   4   1     1    |    4 +   11 =   15  | 11.0
+t=180000 firing 5: mode=  EVB N=4 ctrl_pop=6 data_pop=29
+  t=201000 output -> result: 15 status: 0
+t=204000 firing 6: mode=  EVB N=4 ctrl_pop=6 data_pop=28
+  t=225000 output -> result: 129 status: 0
+t=228000 firing 7: mode=  EVB N=4 ctrl_pop=6 data_pop=27
+  t=249000 output -> result: 547 status: 0
+t=252000 firing 8: mode=  EVB N=4 ctrl_pop=6 data_pop=26
+  t=273000 output -> result: 1593 status: 0
+t=276000 firing 9: mode=SETUP N=4 ctrl_pop=6 data_pop=25
+EVB    0   4   4     4    |    4 +   44 =   48  | 11.0
+t=286000 firing 10: mode=  STP N=10 ctrl_pop=5 data_pop=25
+t=340000 firing 11: mode=SETUP N=10 ctrl_pop=5 data_pop=14
+STP    1  10   -     1    |    4 +   26 =   30  |
+t=350000 firing 12: mode=  EVP N=0 ctrl_pop=4 data_pop=14
+  t=371000 output -> result: 2047 status: 0
+t=374000 firing 13: mode=SETUP N=0 ctrl_pop=4 data_pop=13
+EVP    1  10   1     1    |    4 +   11 =   15  | 11.0
+t=384000 firing 14: mode=  EVB N=1 ctrl_pop=3 data_pop=13
+  t=405000 output -> result: 2047 status: 0
+t=408000 firing 15: mode=SETUP N=1 ctrl_pop=3 data_pop=12
+EVB    1  10   1     1    |    4 +   11 =   15  | 11.0
+t=418000 firing 16: mode=  EVB N=4 ctrl_pop=2 data_pop=12
+  t=439000 output -> result: 11 status: 0
+t=442000 firing 17: mode=  EVB N=4 ctrl_pop=2 data_pop=11
+  t=463000 output -> result: 2047 status: 0
+t=466000 firing 18: mode=  EVB N=4 ctrl_pop=2 data_pop=10
+  t=487000 output -> result: 88573 status: 0
+t=490000 firing 19: mode=  EVB N=4 ctrl_pop=2 data_pop=9
+  t=511000 output -> result: 11 status: 0
+t=514000 firing 20: mode=SETUP N=4 ctrl_pop=2 data_pop=8
+EVB    1  10   4     4    |    4 +   44 =   48  | 11.0
+t=524000 firing 21: mode=  EVB N=8 ctrl_pop=1 data_pop=8
+  t=545000 output -> result: 11 status: 0
+t=548000 firing 22: mode=  EVB N=8 ctrl_pop=1 data_pop=7
+  t=569000 output -> result: 2047 status: 0
+t=572000 firing 23: mode=  EVB N=8 ctrl_pop=1 data_pop=6
+  t=593000 output -> result: 88573 status: 0
+t=596000 firing 24: mode=  EVB N=8 ctrl_pop=1 data_pop=5
+  t=617000 output -> result: 11 status: 0
+t=620000 firing 25: mode=  EVB N=8 ctrl_pop=1 data_pop=4
+  t=641000 output -> result: 2047 status: 0
+t=644000 firing 26: mode=  EVB N=8 ctrl_pop=1 data_pop=3
+  t=665000 output -> result: 88573 status: 0
+t=668000 firing 27: mode=  EVB N=8 ctrl_pop=1 data_pop=2
+  t=689000 output -> result: 11 status: 0
+t=692000 firing 28: mode=  EVB N=8 ctrl_pop=1 data_pop=1
+  t=713000 output -> result: 2047 status: 0
+t=716000 firing 29: mode=SETUP N=8 ctrl_pop=1 data_pop=0
+EVB    1  10   8     8    |    4 +   88 =   92  | 11.0
+t=726000 firing 30: mode=  RST N=0 ctrl_pop=0 data_pop=0
+Done: 31 firings, 19 outputs
+RST    -   -   -     1    |    4 +    4 =    8  |
+EVP: 2 instructions, 22 fire cycles total, 11.0 avg per EVP
+EVB: 4 instructions, 17 x values, 187 fire cycles total, 11.0 avg per x
+$finish called at time : 736 ns : File "/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_1/test_cycles/tb_cycles.v" Line 514
+## quit
+INFO: [Common 17-206] Exiting xsim at Tue Dec  8 20:13:46 2026...

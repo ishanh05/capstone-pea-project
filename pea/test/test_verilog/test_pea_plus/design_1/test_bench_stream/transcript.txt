@@ -1,0 +1,13 @@
+Vivado Simulator v2025.1.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /dept/enee/software/xilinx/2025.1/Vivado/bin/unwrapped/lnx64.o/xelab tb_bench -debug typical -s top 
+Multi-threading is on. Using 70 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+ERROR: [VRFC 10-3180] cannot find port 'evb_b' on this module [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_1/test_bench_stream/tb_bench.v:162]
+ERROR: [VRFC 10-8530] module 'fifo(buffer_size=1024,width=16)' is ignored due to previous errors [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea_plus/design_1/fifo.v:47]
+ERROR: [VRFC 10-8530] module 'pea_enable(BUFFER_SIZE_IN=1024,BUFFER_SIZE_OUT=1024)' is ignored due to previous errors [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea_plus/design_1/pea_plus_enable.v:3]
+ERROR: [VRFC 10-8530] module 'pea_invoke_top_module_FSM_1(BUFFER_SIZE_IN=1024,BUFFER_SIZE_OUT=1024)' is ignored due to previous errors [/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/src/verilog/pea_plus/design_1/pea_plus_invoke_top_FSM_1.v:3]
+ERROR: [XSIM 43-3322] Static elaboration of top level Verilog design unit(s) in library work failed.
+ERROR: Please check the snapshot name which is created during 'xelab',the current snapshot name "xsim.dir/top/xsimk" does not exist 

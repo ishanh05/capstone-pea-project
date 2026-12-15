@@ -1,0 +1,9 @@
+Tests started on: Mon Nov 30 11:42:34 EST 2026
+-----------------------------------------------------
+Test result for:
+/afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea/design_2/test_overflow
+-----------------------------------------------------
+Error comparison result for: 
+/afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_verilog/test_pea/design_2/test_overflow
+Files ../expected-errors.txt and error_output.txt differ
+Tests completed on: Mon Nov 30 11:42:47 EST 2026

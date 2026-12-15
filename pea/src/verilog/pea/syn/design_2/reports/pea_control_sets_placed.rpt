@@ -1,0 +1,112 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date         : Mon Dec 14 03:16:11 2026
+| Host         : compute10.eng.umd.edu running 64-bit unknown
+| Command      : report_control_sets -verbose -file pea_control_sets_placed.rpt
+| Design       : pea_invoke_top_module_1
+| Device       : xczu5ev
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    34 |
+|    Minimum number of control sets                        |    34 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    16 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    34 |
+| >= 0 to < 4        |     3 |
+| >= 4 to < 6        |    12 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     3 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |    15 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               2 |            2 |
+| No           | No                    | Yes                    |              27 |           10 |
+| No           | Yes                   | No                     |               2 |            2 |
+| Yes          | No                    | No                     |              32 |            6 |
+| Yes          | No                    | Yes                    |             121 |           32 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------------------+--------------------------------------------+------------------+------------------+----------------+--------------+
+|        Clock Signal        |                Enable Signal               | Set/Reset Signal | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------------------+--------------------------------------------+------------------+------------------+----------------+--------------+
+|  FSM2/done_out_rst__0      |                                            |                  |                1 |              1 |         1.00 |
+|  FSM2/done_out_reg_i_1_n_0 |                                            |                  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG             | FSM2/next_mode_out[2]_i_1_n_0              | rst_IBUF_inst/O  |                1 |              3 |         3.00 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/A_reg[1]_rep__1_1[0]        |                  |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/A_reg[2]_0[0]               |                  |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/E[0]                        |                  |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/A_reg[2][0]                 |                  |                3 |              4 |         1.33 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/A_reg[1]_rep__1_0[0]        |                  |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/A_reg[1]_rep__1[0]          |                  |                3 |              4 |         1.33 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/A_reg[0]_rep__1_0[0]        |                  |                4 |              4 |         1.00 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/A_reg[0]_rep__1[0]          |                  |                4 |              4 |         1.00 |
+|  clk_IBUF_BUFG             | FSM2/N                                     | rst_IBUF_inst/O  |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/next_counter                | rst_IBUF_inst/O  |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG             | FSM2/eval_FSM3/next_inner_counter          | rst_IBUF_inst/O  |                3 |              4 |         1.33 |
+|  clk_IBUF_BUFG             | FSM2/eval_FSM3/next_counter                | rst_IBUF_inst/O  |                1 |              5 |         5.00 |
+|  clk_IBUF_BUFG             | FSM2/b                                     | rst_IBUF_inst/O  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG             | FSM2/eval_FSM3/FSM_onehot_state[5]_i_1_n_0 | rst_IBUF_inst/O  |                5 |              8 |         1.60 |
+|  clk_IBUF_BUFG             | FSM2/eval_FSM3/next_input_counter          | rst_IBUF_inst/O  |                4 |              8 |         2.00 |
+|  clk_IBUF_BUFG             | FSM2/done_out_fetch                        | rst_IBUF_inst/O  |                3 |             11 |         3.67 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/next_temp_reg_one           | rst_IBUF_inst/O  |                6 |             16 |         2.67 |
+|  clk_IBUF_BUFG             | FSM2/eval_FSM3/next_x_val                  | rst_IBUF_inst/O  |                5 |             16 |         3.20 |
+|  clk_IBUF_BUFG             |                                            | rst_IBUF_inst/O  |               10 |             29 |         2.90 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/p_0_in0_out[0]              |                  |                2 |             32 |        16.00 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/p_0_in0_out[1]              |                  |                2 |             32 |        16.00 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/p_0_in0_out[2]              |                  |                2 |             32 |        16.00 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/p_0_in0_out[3]              |                  |                3 |             32 |        10.67 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/p_0_in0_out[4]              |                  |                2 |             32 |        16.00 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/p_0_in0_out[5]              |                  |                2 |             32 |        16.00 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/p_0_in0_out[6]              |                  |                2 |             32 |        16.00 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/p_0_in0_out[9]              |                  |                2 |             32 |        16.00 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/p_0_in0_out[7]              |                  |                3 |             32 |        10.67 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/p_0_in0_out[8]              |                  |                2 |             32 |        16.00 |
+|  clk_IBUF_BUFG             | FSM2/load_FSM3/p_0_in0_out[10]             |                  |                2 |             32 |        16.00 |
+|  clk_IBUF_BUFG             | FSM2/eval_FSM3/next_acc                    | rst_IBUF_inst/O  |               10 |             34 |         3.40 |
++----------------------------+--------------------------------------------+------------------+------------------+----------------+--------------+
+
+

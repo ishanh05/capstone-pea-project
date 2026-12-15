@@ -1,0 +1,1 @@
+this will test the bounds od the commands by inputting values of A, b, N that are out of bounds.

@@ -1,0 +1,3 @@
+Test count: 2; test failures: 1; error output mismatches: 0
+Test failures: 
+/afs/glue.umd.edu/home/glue/i/h/iho/home/enee408c/enee408c-fall26-dist/team3/test/test_assembler/test02

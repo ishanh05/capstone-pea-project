@@ -1,0 +1,1 @@
+CCV on a CV / entry that is not usable: CCV above N is ignored (no change), CCV on an uninitialized CV produces no output; EVP on it still reports status 1. Ported from design_2.

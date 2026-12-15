@@ -1,0 +1,36 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Tue Dec  1 11:40:55 2026
+# Process ID         : 3308100
+# Current directory  : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea/design_1/test_basic
+# Command line       : xsim -mode tcl -source {xsim.dir/top/xsim_script.tcl}
+# Log file           : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea/design_1/test_basic/xsim.log
+# Journal file       : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea/design_1/test_basic/xsim.jou
+# Running On         : compute8.eng.umd.edu
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
+# CPU Frequency      : 1000.038 MHz
+# CPU Physical cores : 36
+# CPU Logical cores  : 72
+# Host memory        : 200670 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 204965 MB
+# Available Virtual  : 195849 MB
+#-----------------------------------------------------------
+source xsim.dir/top/xsim_script.tcl
+# xsim {top} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## run all
+Loaded 4 instructions and 7 data tokens
+t=30000 firing 0: mode=SETUP N=0 ctrl_pop=4 data_pop=7
+ERROR: stalled waiting for enable (mode=  STP N=4 ctrl_pop=3 data_pop=7)
+Done: 1 firings, 0 outputs
+WARNING: 7 data tokens left unconsumed in the data FIFO
+$finish called at time : 4042 ns : File "/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea/design_1/test_basic/tb_pea.v" Line 357
+## quit
+INFO: [Common 17-206] Exiting xsim at Tue Dec  1 11:40:59 2026...

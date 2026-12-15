@@ -1,0 +1,74 @@
+ctrl_source has been fired.
+data_source has been fired.
+Context Mode: 1, Arg1: 0, Arg2: 1
+CTRL: 101
+pea has been fired.
+ctrl_source has been fired.
+data_source has been fired.
+Context Mode: 2, Arg1: 1, Arg2: 1
+Loaded 1 at 0 in vector 1
+Loaded 1 at 1 in vector 1
+pea has been fired.
+ctrl_source has been fired.
+data_source has been fired.
+Context Mode: 1, Arg1: 1, Arg2: 1
+CTRL: 3000
+pea has been fired.
+ctrl_source has been fired.
+data_source has been fired.
+Context Mode: 5, Arg1: 0, Arg2: 0
+pea has been fired.
+ctrl_source has been fired.
+data_source has been fired.
+Context Mode: 1, Arg1: 0, Arg2: 0
+CTRL: 1100
+pea has been fired.
+data_source has been fired.
+Context Mode: 3, Arg1: 1, Arg2: 0
+pea has been fired.
+result_sink has been fired.
+status_sink has been fired.
+data_source has been fired.
+Context Mode: 1, Arg1: 1, Arg2: 0
+CTRL: 10a
+pea has been fired.
+data_source has been fired.
+data_source has been fired.
+data_source has been fired.
+data_source has been fired.
+data_source has been fired.
+data_source has been fired.
+data_source has been fired.
+Context Mode: 2, Arg1: 1, Arg2: 10
+Loaded 5 at 0 in vector 1
+Loaded 5 at 1 in vector 1
+Loaded 5 at 2 in vector 1
+Loaded 5 at 3 in vector 1
+Loaded 5 at 4 in vector 1
+Loaded 5 at 5 in vector 1
+Loaded 5 at 6 in vector 1
+Loaded 5 at 7 in vector 1
+Loaded 5 at 8 in vector 1
+Loaded 5 at 9 in vector 1
+Loaded 5 at 10 in vector 1
+pea has been fired.
+data_source has been fired.
+Context Mode: 1, Arg1: 1, Arg2: 10
+CTRL: 5109
+pea has been fired.
+Context Mode: 7, Arg1: 1, Arg2: 9
+New Sum: 5, Added Value: 5 * 99^0
+New Sum: 500, Added Value: 5 * 99^1
+New Sum: 49505, Added Value: 5 * 99^2
+New Sum: 4901000, Added Value: 5 * 99^3
+New Sum: 485199005, Added Value: 5 * 99^4
+New Sum: -1662284643, Added Value: 5 * 99^5
+New Sum: 485199005, Added Value: 5 * 99^6
+New Sum: -1662284643, Added Value: 5 * 99^7
+New Sum: 485199005, Added Value: 5 * 99^8
+New Sum: -1662284643, Added Value: 5 * 99^9
+New Sum: 485199005, Added Value: 5 * 99^10
+New sum: 71823749
+pea has been fired.
+result_sink has been fired.
+status_sink has been fired.

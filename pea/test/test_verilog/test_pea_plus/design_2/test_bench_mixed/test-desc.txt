@@ -1,0 +1,1 @@
+Benchmark workload 'mixed' (PEA+ only, adaptive use): 4 polynomials (N = 4, 6, 8, 10), then 6 rounds of 2x CCV, EVB with b = 16, SMU and EVP, then RST. 108 outputs. Cycle counts are written to bench.txt; results go to out.txt as usual.

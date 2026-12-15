@@ -1,0 +1,12 @@
+touch ctrl.txt
+touch data.txt
+../util/assembler_driver.exe code.txt ctrl.txt data.txt
+
+../driver.exe ctrl.txt data.txt result_out.txt status_out.txt > stream_dump.txt
+touch output.txt
+echo "--- Results ---" > output.txt
+cat result_out.txt >> output.txt
+echo "--- Status ---" >> output.txt
+cat status_out.txt >> output.txt
+cat output.txt
+touch error_output.txt

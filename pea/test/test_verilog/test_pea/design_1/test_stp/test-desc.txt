@@ -1,0 +1,4 @@
+STP coefficient loading. Loads N=0 (addr 0), N=10 (addr 7), negative coeffs (addr 2)
+and N=3 (addr 5), then checks each with EVP at x = 0, 1, -1, 2, 3, -4, 123.
+Odd addresses (5, 7) catch address-field decode errors. Re-STPs addr 0 and addr 7
+with a smaller N to check that stale high-order coefficients are cleared.

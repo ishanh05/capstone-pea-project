@@ -1,0 +1,91 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Tue Dec  8 20:13:18 2026
+# Process ID         : 817513
+# Current directory  : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_1/test_ccv_edge
+# Command line       : xsim -mode tcl -source {xsim.dir/top/xsim_script.tcl}
+# Log file           : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_1/test_ccv_edge/xsim.log
+# Journal file       : /afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_1/test_ccv_edge/xsim.jou
+# Running On         : compute11.eng.umd.edu
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
+# CPU Frequency      : 999.869 MHz
+# CPU Physical cores : 36
+# CPU Logical cores  : 72
+# Host memory        : 200670 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 204965 MB
+# Available Virtual  : 197320 MB
+#-----------------------------------------------------------
+source xsim.dir/top/xsim_script.tcl
+# xsim {top} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## run all
+Loaded 23 instructions and 30 data tokens
+t=114000 firing 0: mode=SETUP N=0 ctrl_pop=23 data_pop=30
+t=124000 firing 1: mode=  STP N=2 ctrl_pop=22 data_pop=30
+t=146000 firing 2: mode=SETUP N=2 ctrl_pop=22 data_pop=27
+t=156000 firing 3: mode=  CCV N=0 ctrl_pop=21 data_pop=27
+t=170000 firing 4: mode=SETUP N=0 ctrl_pop=21 data_pop=26
+t=180000 firing 5: mode=  EVP N=0 ctrl_pop=20 data_pop=26
+  t=201000 output -> result: 16 status: 0
+t=204000 firing 6: mode=SETUP N=0 ctrl_pop=20 data_pop=25
+t=214000 firing 7: mode=  CCV N=2 ctrl_pop=19 data_pop=25
+t=228000 firing 8: mode=SETUP N=2 ctrl_pop=19 data_pop=24
+t=238000 firing 9: mode=  EVP N=0 ctrl_pop=18 data_pop=24
+  t=259000 output -> result: 0 status: 0
+t=262000 firing 10: mode=SETUP N=0 ctrl_pop=18 data_pop=23
+t=272000 firing 11: mode=  CCV N=3 ctrl_pop=17 data_pop=23
+t=280000 firing 12: mode=SETUP N=3 ctrl_pop=17 data_pop=22
+t=290000 firing 13: mode=  EVP N=0 ctrl_pop=16 data_pop=22
+  t=311000 output -> result: 0 status: 0
+t=314000 firing 14: mode=SETUP N=0 ctrl_pop=16 data_pop=21
+t=324000 firing 15: mode=  CCV N=11 ctrl_pop=15 data_pop=21
+t=332000 firing 16: mode=SETUP N=11 ctrl_pop=15 data_pop=20
+t=342000 firing 17: mode=  EVP N=0 ctrl_pop=14 data_pop=20
+  t=363000 output -> result: 0 status: 0
+t=366000 firing 18: mode=SETUP N=0 ctrl_pop=14 data_pop=19
+t=376000 firing 19: mode=  STP N=4 ctrl_pop=13 data_pop=19
+t=406000 firing 20: mode=SETUP N=4 ctrl_pop=13 data_pop=14
+t=416000 firing 21: mode=  CCV N=4 ctrl_pop=12 data_pop=14
+t=430000 firing 22: mode=SETUP N=4 ctrl_pop=12 data_pop=13
+t=440000 firing 23: mode=  EVP N=0 ctrl_pop=11 data_pop=13
+  t=461000 output -> result: 6 status: 0
+t=464000 firing 24: mode=SETUP N=0 ctrl_pop=11 data_pop=12
+t=474000 firing 25: mode=  STP N=1 ctrl_pop=10 data_pop=12
+t=492000 firing 26: mode=SETUP N=1 ctrl_pop=10 data_pop=10
+t=502000 firing 27: mode=  CCV N=3 ctrl_pop=9 data_pop=10
+t=510000 firing 28: mode=SETUP N=3 ctrl_pop=9 data_pop=9
+t=520000 firing 29: mode=  EVP N=0 ctrl_pop=8 data_pop=9
+  t=541000 output -> result: 3 status: 0
+t=544000 firing 30: mode=SETUP N=0 ctrl_pop=8 data_pop=8
+t=554000 firing 31: mode=  CCV N=1 ctrl_pop=7 data_pop=8
+t=568000 firing 32: mode=SETUP N=1 ctrl_pop=7 data_pop=7
+t=578000 firing 33: mode=  EVP N=0 ctrl_pop=6 data_pop=7
+  t=599000 output -> result: -32766 status: 0
+t=602000 firing 34: mode=SETUP N=0 ctrl_pop=6 data_pop=6
+t=612000 firing 35: mode=  EVB N=2 ctrl_pop=5 data_pop=6
+  t=633000 output -> result: 1 status: 0
+t=636000 firing 36: mode=  EVB N=2 ctrl_pop=5 data_pop=5
+  t=657000 output -> result: 32768 status: 0
+t=660000 firing 37: mode=SETUP N=2 ctrl_pop=5 data_pop=4
+t=670000 firing 38: mode=  CCV N=0 ctrl_pop=4 data_pop=4
+t=678000 firing 39: mode=SETUP N=0 ctrl_pop=4 data_pop=3
+t=688000 firing 40: mode=  EVP N=0 ctrl_pop=3 data_pop=3
+  t=695000 output -> result: 0 status: 1
+t=698000 firing 41: mode=SETUP N=0 ctrl_pop=3 data_pop=2
+t=708000 firing 42: mode=  RST N=0 ctrl_pop=2 data_pop=2
+t=718000 firing 43: mode=SETUP N=0 ctrl_pop=2 data_pop=2
+t=728000 firing 44: mode=  CCV N=0 ctrl_pop=1 data_pop=2
+t=736000 firing 45: mode=SETUP N=0 ctrl_pop=1 data_pop=1
+t=746000 firing 46: mode=  EVP N=0 ctrl_pop=0 data_pop=1
+  t=753000 output -> result: 0 status: 1
+Done: 47 firings, 11 outputs
+$finish called at time : 756 ns : File "/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea_plus/design_1/test_ccv_edge/tb_pea.v" Line 361
+## quit
+INFO: [Common 17-206] Exiting xsim at Tue Dec  8 20:13:22 2026...

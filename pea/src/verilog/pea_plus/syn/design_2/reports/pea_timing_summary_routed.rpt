@@ -1,0 +1,1925 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date              : Mon Dec 14 03:05:17 2026
+| Host              : compute10.eng.umd.edu running 64-bit unknown
+| Command           : report_timing_summary -max_paths 10 -file pea_timing_summary_routed.rpt -pb pea_timing_summary_routed.pb -rpx pea_timing_summary_routed.rpx -warn_on_violation
+| Design            : pea_plus_invoke_top_module_1
+| Device            : xczu5ev-fbvb900
+| Speed File        : -2  PRODUCTION 1.30 05-15-2022
+| Design State      : Routed
+| Temperature Grade : I
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+Rule       Severity  Description                    Violations  
+---------  --------  -----------------------------  ----------  
+DPIR-2     Warning   Asynchronous driver check      99          
+SYNTH-10   Warning   Wide multiplier                2           
+TIMING-18  Warning   Missing input or output delay  93          
+RTGT-1     Advisory  RAM retargeting possibility    9           
+
+Note: This report is based on the most recent report_methodology run and may not be up-to-date. Run report_methodology on the current design for the latest report.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (37)
+6. checking no_output_delay (43)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (37)
+-------------------------------
+ There are 37 input ports with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (43)
+--------------------------------
+ There are 43 ports with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      5.667        0.000                      0                 2083        0.043        0.000                      0                 2083        4.468        0.000                       0                   542  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock  Waveform(ns)       Period(ns)      Frequency(MHz)
+-----  ------------       ----------      --------------
+clk    {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+clk                 5.667        0.000                      0                 2083        0.043        0.000                      0                 2083        4.468        0.000                       0                   542  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk
+  To Clock:  clk
+
+Setup :            0  Failing Endpoints,  Worst Slack        5.667ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.043ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        4.468ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             5.667ns  (required time - arrival time)
+  Source:                 FSM2/eval_FSM3/x_val_reg[13]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/eval_FSM3/acc_reg[31]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        4.193ns  (logic 2.755ns (65.697%)  route 1.438ns (34.303%))
+  Logic Levels:           12  (CARRY8=2 DSP_A_B_DATA=1 DSP_ALU=2 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=2 DSP_PREADD_DATA=1 LUT2=2)
+  Clock Path Skew:        -0.129ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.648ns = ( 11.648 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.083ns
+    Clock Pessimism Removal (CPR):    0.306ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.151ns (routing 0.170ns, distribution 0.981ns)
+  Clock Net Delay (Destination): 1.007ns (routing 0.155ns, distribution 0.852ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.581     0.581 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.581    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.581 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.323     0.904    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.932 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.151     2.083    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X27Y171        FDCE                                         r  FSM2/eval_FSM3/x_val_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X27Y171        FDCE (Prop_CFF2_SLICEL_C_Q)
+                                                      0.080     2.163 f  FSM2/eval_FSM3/x_val_reg[13]/Q
+                         net (fo=1, routed)           0.464     2.627    FSM2/eval_FSM3/sum0/B[13]
+    DSP48E2_X7Y68        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_B[13]_B2_DATA[13])
+                                                      0.151     2.778 r  FSM2/eval_FSM3/sum0/DSP_A_B_DATA_INST/B2_DATA[13]
+                         net (fo=1, routed)           0.000     2.778    FSM2/eval_FSM3/sum0/DSP_A_B_DATA.B2_DATA<13>
+    DSP48E2_X7Y68        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_B2_DATA[13]_B2B1[13])
+                                                      0.073     2.851 r  FSM2/eval_FSM3/sum0/DSP_PREADD_DATA_INST/B2B1[13]
+                         net (fo=1, routed)           0.000     2.851    FSM2/eval_FSM3/sum0/DSP_PREADD_DATA.B2B1<13>
+    DSP48E2_X7Y68        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_B2B1[13]_V[41])
+                                                      0.609     3.460 f  FSM2/eval_FSM3/sum0/DSP_MULTIPLIER_INST/V[41]
+                         net (fo=1, routed)           0.000     3.460    FSM2/eval_FSM3/sum0/DSP_MULTIPLIER.V<41>
+    DSP48E2_X7Y68        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_V[41]_V_DATA[41])
+                                                      0.046     3.506 r  FSM2/eval_FSM3/sum0/DSP_M_DATA_INST/V_DATA[41]
+                         net (fo=1, routed)           0.000     3.506    FSM2/eval_FSM3/sum0/DSP_M_DATA.V_DATA<41>
+    DSP48E2_X7Y68        DSP_ALU (Prop_DSP_ALU_DSP48E2_V_DATA[41]_ALU_OUT[47])
+                                                      0.571     4.077 f  FSM2/eval_FSM3/sum0/DSP_ALU_INST/ALU_OUT[47]
+                         net (fo=1, routed)           0.000     4.077    FSM2/eval_FSM3/sum0/DSP_ALU.ALU_OUT<47>
+    DSP48E2_X7Y68        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[47]_PCOUT[47])
+                                                      0.122     4.199 r  FSM2/eval_FSM3/sum0/DSP_OUTPUT_INST/PCOUT[47]
+                         net (fo=1, routed)           0.014     4.213    FSM2/eval_FSM3/sum0__0/PCIN[47]
+    DSP48E2_X7Y69        DSP_ALU (Prop_DSP_ALU_DSP48E2_PCIN[47]_ALU_OUT[3])
+                                                      0.546     4.759 f  FSM2/eval_FSM3/sum0__0/DSP_ALU_INST/ALU_OUT[3]
+                         net (fo=1, routed)           0.000     4.759    FSM2/eval_FSM3/sum0__0/DSP_ALU.ALU_OUT<3>
+    DSP48E2_X7Y69        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[3]_P[3])
+                                                      0.109     4.868 r  FSM2/eval_FSM3/sum0__0/DSP_OUTPUT_INST/P[3]
+                         net (fo=3, routed)           0.525     5.393    FSM2/eval_FSM3/sum0__0_n_102
+    SLICE_X29Y170        LUT2 (Prop_F6LUT_SLICEM_I0_O)
+                                                      0.123     5.516 r  FSM2/eval_FSM3/acc[23]_i_6/O
+                         net (fo=1, routed)           0.022     5.538    FSM2/eval_FSM3/acc[23]_i_6_n_0
+    SLICE_X29Y170        CARRY8 (Prop_CARRY8_SLICEM_S[5]_CO[7])
+                                                      0.159     5.697 r  FSM2/eval_FSM3/acc_reg[23]_i_2/CO[7]
+                         net (fo=1, routed)           0.026     5.723    FSM2/eval_FSM3/acc_reg[23]_i_2_n_0
+    SLICE_X29Y171        CARRY8 (Prop_CARRY8_SLICEM_CI_O[7])
+                                                      0.116     5.839 r  FSM2/eval_FSM3/acc_reg[31]_i_2/O[7]
+                         net (fo=1, routed)           0.338     6.177    FSM2/eval_FSM3/in13[31]
+    SLICE_X27Y180        LUT2 (Prop_D6LUT_SLICEL_I1_O)
+                                                      0.050     6.227 r  FSM2/eval_FSM3/acc[31]_i_1/O
+                         net (fo=1, routed)           0.049     6.276    FSM2/eval_FSM3/acc[31]_i_1_n_0
+    SLICE_X27Y180        FDCE                                         r  FSM2/eval_FSM3/acc_reg[31]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+    AB6                                               0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.330    10.330 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000    10.330    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.330 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.287    10.617    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.641 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.007    11.648    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X27Y180        FDCE                                         r  FSM2/eval_FSM3/acc_reg[31]/C
+                         clock pessimism              0.306    11.953    
+                         clock uncertainty           -0.035    11.918    
+    SLICE_X27Y180        FDCE (Setup_DFF_SLICEL_C_D)
+                                                      0.025    11.943    FSM2/eval_FSM3/acc_reg[31]
+  -------------------------------------------------------------------
+                         required time                         11.943    
+                         arrival time                          -6.276    
+  -------------------------------------------------------------------
+                         slack                                  5.667    
+
+Slack (MET) :             5.804ns  (required time - arrival time)
+  Source:                 FSM2/eval_FSM3/x_val_reg[13]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/eval_FSM3/acc_reg[32]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        4.118ns  (logic 2.825ns (68.593%)  route 1.293ns (31.407%))
+  Logic Levels:           13  (CARRY8=3 DSP_A_B_DATA=1 DSP_ALU=2 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=2 DSP_PREADD_DATA=1 LUT2=2)
+  Clock Path Skew:        -0.068ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.657ns = ( 11.657 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.083ns
+    Clock Pessimism Removal (CPR):    0.358ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.151ns (routing 0.170ns, distribution 0.981ns)
+  Clock Net Delay (Destination): 1.016ns (routing 0.155ns, distribution 0.861ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.581     0.581 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.581    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.581 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.323     0.904    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.932 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.151     2.083    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X27Y171        FDCE                                         r  FSM2/eval_FSM3/x_val_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X27Y171        FDCE (Prop_CFF2_SLICEL_C_Q)
+                                                      0.080     2.163 f  FSM2/eval_FSM3/x_val_reg[13]/Q
+                         net (fo=1, routed)           0.464     2.627    FSM2/eval_FSM3/sum0/B[13]
+    DSP48E2_X7Y68        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_B[13]_B2_DATA[13])
+                                                      0.151     2.778 r  FSM2/eval_FSM3/sum0/DSP_A_B_DATA_INST/B2_DATA[13]
+                         net (fo=1, routed)           0.000     2.778    FSM2/eval_FSM3/sum0/DSP_A_B_DATA.B2_DATA<13>
+    DSP48E2_X7Y68        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_B2_DATA[13]_B2B1[13])
+                                                      0.073     2.851 r  FSM2/eval_FSM3/sum0/DSP_PREADD_DATA_INST/B2B1[13]
+                         net (fo=1, routed)           0.000     2.851    FSM2/eval_FSM3/sum0/DSP_PREADD_DATA.B2B1<13>
+    DSP48E2_X7Y68        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_B2B1[13]_V[41])
+                                                      0.609     3.460 f  FSM2/eval_FSM3/sum0/DSP_MULTIPLIER_INST/V[41]
+                         net (fo=1, routed)           0.000     3.460    FSM2/eval_FSM3/sum0/DSP_MULTIPLIER.V<41>
+    DSP48E2_X7Y68        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_V[41]_V_DATA[41])
+                                                      0.046     3.506 r  FSM2/eval_FSM3/sum0/DSP_M_DATA_INST/V_DATA[41]
+                         net (fo=1, routed)           0.000     3.506    FSM2/eval_FSM3/sum0/DSP_M_DATA.V_DATA<41>
+    DSP48E2_X7Y68        DSP_ALU (Prop_DSP_ALU_DSP48E2_V_DATA[41]_ALU_OUT[47])
+                                                      0.571     4.077 f  FSM2/eval_FSM3/sum0/DSP_ALU_INST/ALU_OUT[47]
+                         net (fo=1, routed)           0.000     4.077    FSM2/eval_FSM3/sum0/DSP_ALU.ALU_OUT<47>
+    DSP48E2_X7Y68        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[47]_PCOUT[47])
+                                                      0.122     4.199 r  FSM2/eval_FSM3/sum0/DSP_OUTPUT_INST/PCOUT[47]
+                         net (fo=1, routed)           0.014     4.213    FSM2/eval_FSM3/sum0__0/PCIN[47]
+    DSP48E2_X7Y69        DSP_ALU (Prop_DSP_ALU_DSP48E2_PCIN[47]_ALU_OUT[3])
+                                                      0.546     4.759 f  FSM2/eval_FSM3/sum0__0/DSP_ALU_INST/ALU_OUT[3]
+                         net (fo=1, routed)           0.000     4.759    FSM2/eval_FSM3/sum0__0/DSP_ALU.ALU_OUT<3>
+    DSP48E2_X7Y69        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[3]_P[3])
+                                                      0.109     4.868 r  FSM2/eval_FSM3/sum0__0/DSP_OUTPUT_INST/P[3]
+                         net (fo=3, routed)           0.525     5.393    FSM2/eval_FSM3/sum0__0_n_102
+    SLICE_X29Y170        LUT2 (Prop_F6LUT_SLICEM_I0_O)
+                                                      0.123     5.516 r  FSM2/eval_FSM3/acc[23]_i_6/O
+                         net (fo=1, routed)           0.022     5.538    FSM2/eval_FSM3/acc[23]_i_6_n_0
+    SLICE_X29Y170        CARRY8 (Prop_CARRY8_SLICEM_S[5]_CO[7])
+                                                      0.159     5.697 r  FSM2/eval_FSM3/acc_reg[23]_i_2/CO[7]
+                         net (fo=1, routed)           0.026     5.723    FSM2/eval_FSM3/acc_reg[23]_i_2_n_0
+    SLICE_X29Y171        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.015     5.738 r  FSM2/eval_FSM3/acc_reg[31]_i_2/CO[7]
+                         net (fo=1, routed)           0.026     5.764    FSM2/eval_FSM3/acc_reg[31]_i_2_n_0
+    SLICE_X29Y172        CARRY8 (Prop_CARRY8_SLICEM_CI_O[0])
+                                                      0.056     5.820 r  FSM2/eval_FSM3/acc_reg[33]_i_3/O[0]
+                         net (fo=1, routed)           0.198     6.018    FSM2/eval_FSM3/in13[32]
+    SLICE_X30Y172        LUT2 (Prop_B5LUT_SLICEL_I1_O)
+                                                      0.165     6.183 r  FSM2/eval_FSM3/acc[32]_i_1/O
+                         net (fo=1, routed)           0.018     6.201    FSM2/eval_FSM3/acc[32]_i_1_n_0
+    SLICE_X30Y172        FDCE                                         r  FSM2/eval_FSM3/acc_reg[32]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+    AB6                                               0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.330    10.330 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000    10.330    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.330 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.287    10.617    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.641 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.016    11.657    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X30Y172        FDCE                                         r  FSM2/eval_FSM3/acc_reg[32]/C
+                         clock pessimism              0.358    12.015    
+                         clock uncertainty           -0.035    11.980    
+    SLICE_X30Y172        FDCE (Setup_BFF2_SLICEL_C_D)
+                                                      0.025    12.005    FSM2/eval_FSM3/acc_reg[32]
+  -------------------------------------------------------------------
+                         required time                         12.005    
+                         arrival time                          -6.201    
+  -------------------------------------------------------------------
+                         slack                                  5.804    
+
+Slack (MET) :             5.824ns  (required time - arrival time)
+  Source:                 FSM2/eval_FSM3/x_val_reg[13]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/eval_FSM3/acc_reg[28]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        4.102ns  (logic 2.816ns (68.642%)  route 1.286ns (31.358%))
+  Logic Levels:           12  (CARRY8=2 DSP_A_B_DATA=1 DSP_ALU=2 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=2 DSP_PREADD_DATA=1 LUT2=2)
+  Clock Path Skew:        -0.063ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.662ns = ( 11.662 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.083ns
+    Clock Pessimism Removal (CPR):    0.358ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.151ns (routing 0.170ns, distribution 0.981ns)
+  Clock Net Delay (Destination): 1.021ns (routing 0.155ns, distribution 0.866ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.581     0.581 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.581    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.581 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.323     0.904    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.932 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.151     2.083    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X27Y171        FDCE                                         r  FSM2/eval_FSM3/x_val_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X27Y171        FDCE (Prop_CFF2_SLICEL_C_Q)
+                                                      0.080     2.163 f  FSM2/eval_FSM3/x_val_reg[13]/Q
+                         net (fo=1, routed)           0.464     2.627    FSM2/eval_FSM3/sum0/B[13]
+    DSP48E2_X7Y68        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_B[13]_B2_DATA[13])
+                                                      0.151     2.778 r  FSM2/eval_FSM3/sum0/DSP_A_B_DATA_INST/B2_DATA[13]
+                         net (fo=1, routed)           0.000     2.778    FSM2/eval_FSM3/sum0/DSP_A_B_DATA.B2_DATA<13>
+    DSP48E2_X7Y68        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_B2_DATA[13]_B2B1[13])
+                                                      0.073     2.851 r  FSM2/eval_FSM3/sum0/DSP_PREADD_DATA_INST/B2B1[13]
+                         net (fo=1, routed)           0.000     2.851    FSM2/eval_FSM3/sum0/DSP_PREADD_DATA.B2B1<13>
+    DSP48E2_X7Y68        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_B2B1[13]_V[41])
+                                                      0.609     3.460 f  FSM2/eval_FSM3/sum0/DSP_MULTIPLIER_INST/V[41]
+                         net (fo=1, routed)           0.000     3.460    FSM2/eval_FSM3/sum0/DSP_MULTIPLIER.V<41>
+    DSP48E2_X7Y68        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_V[41]_V_DATA[41])
+                                                      0.046     3.506 r  FSM2/eval_FSM3/sum0/DSP_M_DATA_INST/V_DATA[41]
+                         net (fo=1, routed)           0.000     3.506    FSM2/eval_FSM3/sum0/DSP_M_DATA.V_DATA<41>
+    DSP48E2_X7Y68        DSP_ALU (Prop_DSP_ALU_DSP48E2_V_DATA[41]_ALU_OUT[47])
+                                                      0.571     4.077 f  FSM2/eval_FSM3/sum0/DSP_ALU_INST/ALU_OUT[47]
+                         net (fo=1, routed)           0.000     4.077    FSM2/eval_FSM3/sum0/DSP_ALU.ALU_OUT<47>
+    DSP48E2_X7Y68        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[47]_PCOUT[47])
+                                                      0.122     4.199 r  FSM2/eval_FSM3/sum0/DSP_OUTPUT_INST/PCOUT[47]
+                         net (fo=1, routed)           0.014     4.213    FSM2/eval_FSM3/sum0__0/PCIN[47]
+    DSP48E2_X7Y69        DSP_ALU (Prop_DSP_ALU_DSP48E2_PCIN[47]_ALU_OUT[3])
+                                                      0.546     4.759 f  FSM2/eval_FSM3/sum0__0/DSP_ALU_INST/ALU_OUT[3]
+                         net (fo=1, routed)           0.000     4.759    FSM2/eval_FSM3/sum0__0/DSP_ALU.ALU_OUT<3>
+    DSP48E2_X7Y69        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[3]_P[3])
+                                                      0.109     4.868 r  FSM2/eval_FSM3/sum0__0/DSP_OUTPUT_INST/P[3]
+                         net (fo=3, routed)           0.525     5.393    FSM2/eval_FSM3/sum0__0_n_102
+    SLICE_X29Y170        LUT2 (Prop_F6LUT_SLICEM_I0_O)
+                                                      0.123     5.516 r  FSM2/eval_FSM3/acc[23]_i_6/O
+                         net (fo=1, routed)           0.022     5.538    FSM2/eval_FSM3/acc[23]_i_6_n_0
+    SLICE_X29Y170        CARRY8 (Prop_CARRY8_SLICEM_S[5]_CO[7])
+                                                      0.159     5.697 r  FSM2/eval_FSM3/acc_reg[23]_i_2/CO[7]
+                         net (fo=1, routed)           0.026     5.723    FSM2/eval_FSM3/acc_reg[23]_i_2_n_0
+    SLICE_X29Y171        CARRY8 (Prop_CARRY8_SLICEM_CI_O[4])
+                                                      0.086     5.809 r  FSM2/eval_FSM3/acc_reg[31]_i_2/O[4]
+                         net (fo=1, routed)           0.217     6.026    FSM2/eval_FSM3/in13[28]
+    SLICE_X30Y171        LUT2 (Prop_B5LUT_SLICEL_I1_O)
+                                                      0.141     6.167 r  FSM2/eval_FSM3/acc[28]_i_1/O
+                         net (fo=1, routed)           0.018     6.185    FSM2/eval_FSM3/acc[28]_i_1_n_0
+    SLICE_X30Y171        FDCE                                         r  FSM2/eval_FSM3/acc_reg[28]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+    AB6                                               0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.330    10.330 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000    10.330    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.330 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.287    10.617    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.641 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.021    11.662    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X30Y171        FDCE                                         r  FSM2/eval_FSM3/acc_reg[28]/C
+                         clock pessimism              0.358    12.020    
+                         clock uncertainty           -0.035    11.984    
+    SLICE_X30Y171        FDCE (Setup_BFF2_SLICEL_C_D)
+                                                      0.025    12.009    FSM2/eval_FSM3/acc_reg[28]
+  -------------------------------------------------------------------
+                         required time                         12.009    
+                         arrival time                          -6.185    
+  -------------------------------------------------------------------
+                         slack                                  5.824    
+
+Slack (MET) :             5.842ns  (required time - arrival time)
+  Source:                 FSM2/eval_FSM3/x_val_reg[13]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/eval_FSM3/acc_reg[29]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        4.080ns  (logic 2.801ns (68.644%)  route 1.279ns (31.356%))
+  Logic Levels:           12  (CARRY8=2 DSP_A_B_DATA=1 DSP_ALU=2 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=2 DSP_PREADD_DATA=1 LUT2=2)
+  Clock Path Skew:        -0.068ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.657ns = ( 11.657 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.083ns
+    Clock Pessimism Removal (CPR):    0.358ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.151ns (routing 0.170ns, distribution 0.981ns)
+  Clock Net Delay (Destination): 1.016ns (routing 0.155ns, distribution 0.861ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.581     0.581 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.581    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.581 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.323     0.904    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.932 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.151     2.083    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X27Y171        FDCE                                         r  FSM2/eval_FSM3/x_val_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X27Y171        FDCE (Prop_CFF2_SLICEL_C_Q)
+                                                      0.080     2.163 f  FSM2/eval_FSM3/x_val_reg[13]/Q
+                         net (fo=1, routed)           0.464     2.627    FSM2/eval_FSM3/sum0/B[13]
+    DSP48E2_X7Y68        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_B[13]_B2_DATA[13])
+                                                      0.151     2.778 r  FSM2/eval_FSM3/sum0/DSP_A_B_DATA_INST/B2_DATA[13]
+                         net (fo=1, routed)           0.000     2.778    FSM2/eval_FSM3/sum0/DSP_A_B_DATA.B2_DATA<13>
+    DSP48E2_X7Y68        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_B2_DATA[13]_B2B1[13])
+                                                      0.073     2.851 r  FSM2/eval_FSM3/sum0/DSP_PREADD_DATA_INST/B2B1[13]
+                         net (fo=1, routed)           0.000     2.851    FSM2/eval_FSM3/sum0/DSP_PREADD_DATA.B2B1<13>
+    DSP48E2_X7Y68        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_B2B1[13]_V[41])
+                                                      0.609     3.460 f  FSM2/eval_FSM3/sum0/DSP_MULTIPLIER_INST/V[41]
+                         net (fo=1, routed)           0.000     3.460    FSM2/eval_FSM3/sum0/DSP_MULTIPLIER.V<41>
+    DSP48E2_X7Y68        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_V[41]_V_DATA[41])
+                                                      0.046     3.506 r  FSM2/eval_FSM3/sum0/DSP_M_DATA_INST/V_DATA[41]
+                         net (fo=1, routed)           0.000     3.506    FSM2/eval_FSM3/sum0/DSP_M_DATA.V_DATA<41>
+    DSP48E2_X7Y68        DSP_ALU (Prop_DSP_ALU_DSP48E2_V_DATA[41]_ALU_OUT[47])
+                                                      0.571     4.077 f  FSM2/eval_FSM3/sum0/DSP_ALU_INST/ALU_OUT[47]
+                         net (fo=1, routed)           0.000     4.077    FSM2/eval_FSM3/sum0/DSP_ALU.ALU_OUT<47>
+    DSP48E2_X7Y68        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[47]_PCOUT[47])
+                                                      0.122     4.199 r  FSM2/eval_FSM3/sum0/DSP_OUTPUT_INST/PCOUT[47]
+                         net (fo=1, routed)           0.014     4.213    FSM2/eval_FSM3/sum0__0/PCIN[47]
+    DSP48E2_X7Y69        DSP_ALU (Prop_DSP_ALU_DSP48E2_PCIN[47]_ALU_OUT[3])
+                                                      0.546     4.759 f  FSM2/eval_FSM3/sum0__0/DSP_ALU_INST/ALU_OUT[3]
+                         net (fo=1, routed)           0.000     4.759    FSM2/eval_FSM3/sum0__0/DSP_ALU.ALU_OUT<3>
+    DSP48E2_X7Y69        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[3]_P[3])
+                                                      0.109     4.868 r  FSM2/eval_FSM3/sum0__0/DSP_OUTPUT_INST/P[3]
+                         net (fo=3, routed)           0.525     5.393    FSM2/eval_FSM3/sum0__0_n_102
+    SLICE_X29Y170        LUT2 (Prop_F6LUT_SLICEM_I0_O)
+                                                      0.123     5.516 r  FSM2/eval_FSM3/acc[23]_i_6/O
+                         net (fo=1, routed)           0.022     5.538    FSM2/eval_FSM3/acc[23]_i_6_n_0
+    SLICE_X29Y170        CARRY8 (Prop_CARRY8_SLICEM_S[5]_CO[7])
+                                                      0.159     5.697 r  FSM2/eval_FSM3/acc_reg[23]_i_2/CO[7]
+                         net (fo=1, routed)           0.026     5.723    FSM2/eval_FSM3/acc_reg[23]_i_2_n_0
+    SLICE_X29Y171        CARRY8 (Prop_CARRY8_SLICEM_CI_O[5])
+                                                      0.116     5.839 r  FSM2/eval_FSM3/acc_reg[31]_i_2/O[5]
+                         net (fo=1, routed)           0.178     6.017    FSM2/eval_FSM3/in13[29]
+    SLICE_X30Y172        LUT2 (Prop_C6LUT_SLICEL_I1_O)
+                                                      0.096     6.113 r  FSM2/eval_FSM3/acc[29]_i_1/O
+                         net (fo=1, routed)           0.050     6.163    FSM2/eval_FSM3/acc[29]_i_1_n_0
+    SLICE_X30Y172        FDCE                                         r  FSM2/eval_FSM3/acc_reg[29]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+    AB6                                               0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.330    10.330 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000    10.330    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.330 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.287    10.617    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.641 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.016    11.657    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X30Y172        FDCE                                         r  FSM2/eval_FSM3/acc_reg[29]/C
+                         clock pessimism              0.358    12.015    
+                         clock uncertainty           -0.035    11.980    
+    SLICE_X30Y172        FDCE (Setup_CFF_SLICEL_C_D)
+                                                      0.025    12.005    FSM2/eval_FSM3/acc_reg[29]
+  -------------------------------------------------------------------
+                         required time                         12.005    
+                         arrival time                          -6.163    
+  -------------------------------------------------------------------
+                         slack                                  5.842    
+
+Slack (MET) :             5.880ns  (required time - arrival time)
+  Source:                 FSM2/eval_FSM3/x_val_reg[13]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/eval_FSM3/acc_reg[33]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        4.042ns  (logic 2.816ns (69.660%)  route 1.226ns (30.340%))
+  Logic Levels:           13  (CARRY8=3 DSP_A_B_DATA=1 DSP_ALU=2 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=2 DSP_PREADD_DATA=1 LUT2=2)
+  Clock Path Skew:        -0.068ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.657ns = ( 11.657 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.083ns
+    Clock Pessimism Removal (CPR):    0.358ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.151ns (routing 0.170ns, distribution 0.981ns)
+  Clock Net Delay (Destination): 1.016ns (routing 0.155ns, distribution 0.861ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.581     0.581 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.581    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.581 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.323     0.904    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.932 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.151     2.083    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X27Y171        FDCE                                         r  FSM2/eval_FSM3/x_val_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X27Y171        FDCE (Prop_CFF2_SLICEL_C_Q)
+                                                      0.080     2.163 f  FSM2/eval_FSM3/x_val_reg[13]/Q
+                         net (fo=1, routed)           0.464     2.627    FSM2/eval_FSM3/sum0/B[13]
+    DSP48E2_X7Y68        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_B[13]_B2_DATA[13])
+                                                      0.151     2.778 r  FSM2/eval_FSM3/sum0/DSP_A_B_DATA_INST/B2_DATA[13]
+                         net (fo=1, routed)           0.000     2.778    FSM2/eval_FSM3/sum0/DSP_A_B_DATA.B2_DATA<13>
+    DSP48E2_X7Y68        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_B2_DATA[13]_B2B1[13])
+                                                      0.073     2.851 r  FSM2/eval_FSM3/sum0/DSP_PREADD_DATA_INST/B2B1[13]
+                         net (fo=1, routed)           0.000     2.851    FSM2/eval_FSM3/sum0/DSP_PREADD_DATA.B2B1<13>
+    DSP48E2_X7Y68        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_B2B1[13]_V[41])
+                                                      0.609     3.460 f  FSM2/eval_FSM3/sum0/DSP_MULTIPLIER_INST/V[41]
+                         net (fo=1, routed)           0.000     3.460    FSM2/eval_FSM3/sum0/DSP_MULTIPLIER.V<41>
+    DSP48E2_X7Y68        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_V[41]_V_DATA[41])
+                                                      0.046     3.506 r  FSM2/eval_FSM3/sum0/DSP_M_DATA_INST/V_DATA[41]
+                         net (fo=1, routed)           0.000     3.506    FSM2/eval_FSM3/sum0/DSP_M_DATA.V_DATA<41>
+    DSP48E2_X7Y68        DSP_ALU (Prop_DSP_ALU_DSP48E2_V_DATA[41]_ALU_OUT[47])
+                                                      0.571     4.077 f  FSM2/eval_FSM3/sum0/DSP_ALU_INST/ALU_OUT[47]
+                         net (fo=1, routed)           0.000     4.077    FSM2/eval_FSM3/sum0/DSP_ALU.ALU_OUT<47>
+    DSP48E2_X7Y68        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[47]_PCOUT[47])
+                                                      0.122     4.199 r  FSM2/eval_FSM3/sum0/DSP_OUTPUT_INST/PCOUT[47]
+                         net (fo=1, routed)           0.014     4.213    FSM2/eval_FSM3/sum0__0/PCIN[47]
+    DSP48E2_X7Y69        DSP_ALU (Prop_DSP_ALU_DSP48E2_PCIN[47]_ALU_OUT[3])
+                                                      0.546     4.759 f  FSM2/eval_FSM3/sum0__0/DSP_ALU_INST/ALU_OUT[3]
+                         net (fo=1, routed)           0.000     4.759    FSM2/eval_FSM3/sum0__0/DSP_ALU.ALU_OUT<3>
+    DSP48E2_X7Y69        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[3]_P[3])
+                                                      0.109     4.868 r  FSM2/eval_FSM3/sum0__0/DSP_OUTPUT_INST/P[3]
+                         net (fo=3, routed)           0.525     5.393    FSM2/eval_FSM3/sum0__0_n_102
+    SLICE_X29Y170        LUT2 (Prop_F6LUT_SLICEM_I0_O)
+                                                      0.123     5.516 r  FSM2/eval_FSM3/acc[23]_i_6/O
+                         net (fo=1, routed)           0.022     5.538    FSM2/eval_FSM3/acc[23]_i_6_n_0
+    SLICE_X29Y170        CARRY8 (Prop_CARRY8_SLICEM_S[5]_CO[7])
+                                                      0.159     5.697 r  FSM2/eval_FSM3/acc_reg[23]_i_2/CO[7]
+                         net (fo=1, routed)           0.026     5.723    FSM2/eval_FSM3/acc_reg[23]_i_2_n_0
+    SLICE_X29Y171        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.015     5.738 r  FSM2/eval_FSM3/acc_reg[31]_i_2/CO[7]
+                         net (fo=1, routed)           0.026     5.764    FSM2/eval_FSM3/acc_reg[31]_i_2_n_0
+    SLICE_X29Y172        CARRY8 (Prop_CARRY8_SLICEM_CI_O[1])
+                                                      0.076     5.840 r  FSM2/eval_FSM3/acc_reg[33]_i_3/O[1]
+                         net (fo=1, routed)           0.133     5.973    FSM2/eval_FSM3/in13[33]
+    SLICE_X30Y172        LUT2 (Prop_C5LUT_SLICEL_I1_O)
+                                                      0.136     6.109 r  FSM2/eval_FSM3/acc[33]_i_2/O
+                         net (fo=1, routed)           0.016     6.125    FSM2/eval_FSM3/acc[33]_i_2_n_0
+    SLICE_X30Y172        FDCE                                         r  FSM2/eval_FSM3/acc_reg[33]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+    AB6                                               0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.330    10.330 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000    10.330    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.330 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.287    10.617    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.641 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.016    11.657    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X30Y172        FDCE                                         r  FSM2/eval_FSM3/acc_reg[33]/C
+                         clock pessimism              0.358    12.015    
+                         clock uncertainty           -0.035    11.980    
+    SLICE_X30Y172        FDCE (Setup_CFF2_SLICEL_C_D)
+                                                      0.025    12.005    FSM2/eval_FSM3/acc_reg[33]
+  -------------------------------------------------------------------
+                         required time                         12.005    
+                         arrival time                          -6.125    
+  -------------------------------------------------------------------
+                         slack                                  5.880    
+
+Slack (MET) :             5.911ns  (required time - arrival time)
+  Source:                 FSM2/eval_FSM3/x_val_reg[13]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/eval_FSM3/acc_reg[30]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        4.011ns  (logic 2.743ns (68.379%)  route 1.268ns (31.621%))
+  Logic Levels:           12  (CARRY8=2 DSP_A_B_DATA=1 DSP_ALU=2 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=2 DSP_PREADD_DATA=1 LUT2=2)
+  Clock Path Skew:        -0.068ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.657ns = ( 11.657 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.083ns
+    Clock Pessimism Removal (CPR):    0.358ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.151ns (routing 0.170ns, distribution 0.981ns)
+  Clock Net Delay (Destination): 1.016ns (routing 0.155ns, distribution 0.861ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.581     0.581 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.581    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.581 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.323     0.904    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.932 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.151     2.083    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X27Y171        FDCE                                         r  FSM2/eval_FSM3/x_val_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X27Y171        FDCE (Prop_CFF2_SLICEL_C_Q)
+                                                      0.080     2.163 f  FSM2/eval_FSM3/x_val_reg[13]/Q
+                         net (fo=1, routed)           0.464     2.627    FSM2/eval_FSM3/sum0/B[13]
+    DSP48E2_X7Y68        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_B[13]_B2_DATA[13])
+                                                      0.151     2.778 r  FSM2/eval_FSM3/sum0/DSP_A_B_DATA_INST/B2_DATA[13]
+                         net (fo=1, routed)           0.000     2.778    FSM2/eval_FSM3/sum0/DSP_A_B_DATA.B2_DATA<13>
+    DSP48E2_X7Y68        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_B2_DATA[13]_B2B1[13])
+                                                      0.073     2.851 r  FSM2/eval_FSM3/sum0/DSP_PREADD_DATA_INST/B2B1[13]
+                         net (fo=1, routed)           0.000     2.851    FSM2/eval_FSM3/sum0/DSP_PREADD_DATA.B2B1<13>
+    DSP48E2_X7Y68        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_B2B1[13]_V[41])
+                                                      0.609     3.460 f  FSM2/eval_FSM3/sum0/DSP_MULTIPLIER_INST/V[41]
+                         net (fo=1, routed)           0.000     3.460    FSM2/eval_FSM3/sum0/DSP_MULTIPLIER.V<41>
+    DSP48E2_X7Y68        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_V[41]_V_DATA[41])
+                                                      0.046     3.506 r  FSM2/eval_FSM3/sum0/DSP_M_DATA_INST/V_DATA[41]
+                         net (fo=1, routed)           0.000     3.506    FSM2/eval_FSM3/sum0/DSP_M_DATA.V_DATA<41>
+    DSP48E2_X7Y68        DSP_ALU (Prop_DSP_ALU_DSP48E2_V_DATA[41]_ALU_OUT[47])
+                                                      0.571     4.077 f  FSM2/eval_FSM3/sum0/DSP_ALU_INST/ALU_OUT[47]
+                         net (fo=1, routed)           0.000     4.077    FSM2/eval_FSM3/sum0/DSP_ALU.ALU_OUT<47>
+    DSP48E2_X7Y68        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[47]_PCOUT[47])
+                                                      0.122     4.199 r  FSM2/eval_FSM3/sum0/DSP_OUTPUT_INST/PCOUT[47]
+                         net (fo=1, routed)           0.014     4.213    FSM2/eval_FSM3/sum0__0/PCIN[47]
+    DSP48E2_X7Y69        DSP_ALU (Prop_DSP_ALU_DSP48E2_PCIN[47]_ALU_OUT[3])
+                                                      0.546     4.759 f  FSM2/eval_FSM3/sum0__0/DSP_ALU_INST/ALU_OUT[3]
+                         net (fo=1, routed)           0.000     4.759    FSM2/eval_FSM3/sum0__0/DSP_ALU.ALU_OUT<3>
+    DSP48E2_X7Y69        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[3]_P[3])
+                                                      0.109     4.868 r  FSM2/eval_FSM3/sum0__0/DSP_OUTPUT_INST/P[3]
+                         net (fo=3, routed)           0.525     5.393    FSM2/eval_FSM3/sum0__0_n_102
+    SLICE_X29Y170        LUT2 (Prop_F6LUT_SLICEM_I0_O)
+                                                      0.123     5.516 r  FSM2/eval_FSM3/acc[23]_i_6/O
+                         net (fo=1, routed)           0.022     5.538    FSM2/eval_FSM3/acc[23]_i_6_n_0
+    SLICE_X29Y170        CARRY8 (Prop_CARRY8_SLICEM_S[5]_CO[7])
+                                                      0.159     5.697 r  FSM2/eval_FSM3/acc_reg[23]_i_2/CO[7]
+                         net (fo=1, routed)           0.026     5.723    FSM2/eval_FSM3/acc_reg[23]_i_2_n_0
+    SLICE_X29Y171        CARRY8 (Prop_CARRY8_SLICEM_CI_O[6])
+                                                      0.103     5.826 r  FSM2/eval_FSM3/acc_reg[31]_i_2/O[6]
+                         net (fo=1, routed)           0.168     5.994    FSM2/eval_FSM3/in13[30]
+    SLICE_X30Y172        LUT2 (Prop_B6LUT_SLICEL_I1_O)
+                                                      0.051     6.045 r  FSM2/eval_FSM3/acc[30]_i_1/O
+                         net (fo=1, routed)           0.049     6.094    FSM2/eval_FSM3/acc[30]_i_1_n_0
+    SLICE_X30Y172        FDCE                                         r  FSM2/eval_FSM3/acc_reg[30]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+    AB6                                               0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.330    10.330 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000    10.330    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.330 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.287    10.617    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.641 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.016    11.657    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X30Y172        FDCE                                         r  FSM2/eval_FSM3/acc_reg[30]/C
+                         clock pessimism              0.358    12.015    
+                         clock uncertainty           -0.035    11.980    
+    SLICE_X30Y172        FDCE (Setup_BFF_SLICEL_C_D)
+                                                      0.025    12.005    FSM2/eval_FSM3/acc_reg[30]
+  -------------------------------------------------------------------
+                         required time                         12.005    
+                         arrival time                          -6.094    
+  -------------------------------------------------------------------
+                         slack                                  5.911    
+
+Slack (MET) :             5.923ns  (required time - arrival time)
+  Source:                 FSM2/eval_FSM3/x_val_reg[13]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/eval_FSM3/acc_reg[20]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.998ns  (logic 2.635ns (65.900%)  route 1.363ns (34.100%))
+  Logic Levels:           11  (CARRY8=1 DSP_A_B_DATA=1 DSP_ALU=2 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=2 DSP_PREADD_DATA=1 LUT2=2)
+  Clock Path Skew:        -0.069ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.656ns = ( 11.656 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.083ns
+    Clock Pessimism Removal (CPR):    0.358ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.151ns (routing 0.170ns, distribution 0.981ns)
+  Clock Net Delay (Destination): 1.015ns (routing 0.155ns, distribution 0.860ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.581     0.581 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.581    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.581 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.323     0.904    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.932 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.151     2.083    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X27Y171        FDCE                                         r  FSM2/eval_FSM3/x_val_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X27Y171        FDCE (Prop_CFF2_SLICEL_C_Q)
+                                                      0.080     2.163 f  FSM2/eval_FSM3/x_val_reg[13]/Q
+                         net (fo=1, routed)           0.464     2.627    FSM2/eval_FSM3/sum0/B[13]
+    DSP48E2_X7Y68        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_B[13]_B2_DATA[13])
+                                                      0.151     2.778 r  FSM2/eval_FSM3/sum0/DSP_A_B_DATA_INST/B2_DATA[13]
+                         net (fo=1, routed)           0.000     2.778    FSM2/eval_FSM3/sum0/DSP_A_B_DATA.B2_DATA<13>
+    DSP48E2_X7Y68        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_B2_DATA[13]_B2B1[13])
+                                                      0.073     2.851 r  FSM2/eval_FSM3/sum0/DSP_PREADD_DATA_INST/B2B1[13]
+                         net (fo=1, routed)           0.000     2.851    FSM2/eval_FSM3/sum0/DSP_PREADD_DATA.B2B1<13>
+    DSP48E2_X7Y68        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_B2B1[13]_V[41])
+                                                      0.609     3.460 f  FSM2/eval_FSM3/sum0/DSP_MULTIPLIER_INST/V[41]
+                         net (fo=1, routed)           0.000     3.460    FSM2/eval_FSM3/sum0/DSP_MULTIPLIER.V<41>
+    DSP48E2_X7Y68        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_V[41]_V_DATA[41])
+                                                      0.046     3.506 r  FSM2/eval_FSM3/sum0/DSP_M_DATA_INST/V_DATA[41]
+                         net (fo=1, routed)           0.000     3.506    FSM2/eval_FSM3/sum0/DSP_M_DATA.V_DATA<41>
+    DSP48E2_X7Y68        DSP_ALU (Prop_DSP_ALU_DSP48E2_V_DATA[41]_ALU_OUT[47])
+                                                      0.571     4.077 f  FSM2/eval_FSM3/sum0/DSP_ALU_INST/ALU_OUT[47]
+                         net (fo=1, routed)           0.000     4.077    FSM2/eval_FSM3/sum0/DSP_ALU.ALU_OUT<47>
+    DSP48E2_X7Y68        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[47]_PCOUT[47])
+                                                      0.122     4.199 r  FSM2/eval_FSM3/sum0/DSP_OUTPUT_INST/PCOUT[47]
+                         net (fo=1, routed)           0.014     4.213    FSM2/eval_FSM3/sum0__0/PCIN[47]
+    DSP48E2_X7Y69        DSP_ALU (Prop_DSP_ALU_DSP48E2_PCIN[47]_ALU_OUT[3])
+                                                      0.546     4.759 f  FSM2/eval_FSM3/sum0__0/DSP_ALU_INST/ALU_OUT[3]
+                         net (fo=1, routed)           0.000     4.759    FSM2/eval_FSM3/sum0__0/DSP_ALU.ALU_OUT<3>
+    DSP48E2_X7Y69        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[3]_P[3])
+                                                      0.109     4.868 r  FSM2/eval_FSM3/sum0__0/DSP_OUTPUT_INST/P[3]
+                         net (fo=3, routed)           0.526     5.394    FSM2/eval_FSM3/sum0__0_n_102
+    SLICE_X29Y170        LUT2 (Prop_E6LUT_SLICEM_I1_O)
+                                                      0.124     5.518 r  FSM2/eval_FSM3/acc[23]_i_7/O
+                         net (fo=1, routed)           0.014     5.532    FSM2/eval_FSM3/acc[23]_i_7_n_0
+    SLICE_X29Y170        CARRY8 (Prop_CARRY8_SLICEM_S[4]_O[4])
+                                                      0.063     5.595 r  FSM2/eval_FSM3/acc_reg[23]_i_2/O[4]
+                         net (fo=1, routed)           0.327     5.922    FSM2/eval_FSM3/in13[20]
+    SLICE_X30Y170        LUT2 (Prop_B5LUT_SLICEL_I1_O)
+                                                      0.141     6.063 r  FSM2/eval_FSM3/acc[20]_i_1/O
+                         net (fo=1, routed)           0.018     6.081    FSM2/eval_FSM3/acc[20]_i_1_n_0
+    SLICE_X30Y170        FDCE                                         r  FSM2/eval_FSM3/acc_reg[20]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+    AB6                                               0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.330    10.330 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000    10.330    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.330 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.287    10.617    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.641 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.015    11.656    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X30Y170        FDCE                                         r  FSM2/eval_FSM3/acc_reg[20]/C
+                         clock pessimism              0.358    12.014    
+                         clock uncertainty           -0.035    11.979    
+    SLICE_X30Y170        FDCE (Setup_BFF2_SLICEL_C_D)
+                                                      0.025    12.004    FSM2/eval_FSM3/acc_reg[20]
+  -------------------------------------------------------------------
+                         required time                         12.004    
+                         arrival time                          -6.081    
+  -------------------------------------------------------------------
+                         slack                                  5.923    
+
+Slack (MET) :             5.937ns  (required time - arrival time)
+  Source:                 FSM2/eval_FSM3/x_val_reg[13]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/eval_FSM3/acc_reg[26]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.989ns  (logic 2.792ns (69.984%)  route 1.197ns (30.016%))
+  Logic Levels:           12  (CARRY8=2 DSP_A_B_DATA=1 DSP_ALU=2 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=2 DSP_PREADD_DATA=1 LUT2=2)
+  Clock Path Skew:        -0.063ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.662ns = ( 11.662 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.083ns
+    Clock Pessimism Removal (CPR):    0.358ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.151ns (routing 0.170ns, distribution 0.981ns)
+  Clock Net Delay (Destination): 1.021ns (routing 0.155ns, distribution 0.866ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.581     0.581 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.581    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.581 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.323     0.904    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.932 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.151     2.083    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X27Y171        FDCE                                         r  FSM2/eval_FSM3/x_val_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X27Y171        FDCE (Prop_CFF2_SLICEL_C_Q)
+                                                      0.080     2.163 f  FSM2/eval_FSM3/x_val_reg[13]/Q
+                         net (fo=1, routed)           0.464     2.627    FSM2/eval_FSM3/sum0/B[13]
+    DSP48E2_X7Y68        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_B[13]_B2_DATA[13])
+                                                      0.151     2.778 r  FSM2/eval_FSM3/sum0/DSP_A_B_DATA_INST/B2_DATA[13]
+                         net (fo=1, routed)           0.000     2.778    FSM2/eval_FSM3/sum0/DSP_A_B_DATA.B2_DATA<13>
+    DSP48E2_X7Y68        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_B2_DATA[13]_B2B1[13])
+                                                      0.073     2.851 r  FSM2/eval_FSM3/sum0/DSP_PREADD_DATA_INST/B2B1[13]
+                         net (fo=1, routed)           0.000     2.851    FSM2/eval_FSM3/sum0/DSP_PREADD_DATA.B2B1<13>
+    DSP48E2_X7Y68        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_B2B1[13]_V[41])
+                                                      0.609     3.460 f  FSM2/eval_FSM3/sum0/DSP_MULTIPLIER_INST/V[41]
+                         net (fo=1, routed)           0.000     3.460    FSM2/eval_FSM3/sum0/DSP_MULTIPLIER.V<41>
+    DSP48E2_X7Y68        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_V[41]_V_DATA[41])
+                                                      0.046     3.506 r  FSM2/eval_FSM3/sum0/DSP_M_DATA_INST/V_DATA[41]
+                         net (fo=1, routed)           0.000     3.506    FSM2/eval_FSM3/sum0/DSP_M_DATA.V_DATA<41>
+    DSP48E2_X7Y68        DSP_ALU (Prop_DSP_ALU_DSP48E2_V_DATA[41]_ALU_OUT[47])
+                                                      0.571     4.077 f  FSM2/eval_FSM3/sum0/DSP_ALU_INST/ALU_OUT[47]
+                         net (fo=1, routed)           0.000     4.077    FSM2/eval_FSM3/sum0/DSP_ALU.ALU_OUT<47>
+    DSP48E2_X7Y68        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[47]_PCOUT[47])
+                                                      0.122     4.199 r  FSM2/eval_FSM3/sum0/DSP_OUTPUT_INST/PCOUT[47]
+                         net (fo=1, routed)           0.014     4.213    FSM2/eval_FSM3/sum0__0/PCIN[47]
+    DSP48E2_X7Y69        DSP_ALU (Prop_DSP_ALU_DSP48E2_PCIN[47]_ALU_OUT[3])
+                                                      0.546     4.759 f  FSM2/eval_FSM3/sum0__0/DSP_ALU_INST/ALU_OUT[3]
+                         net (fo=1, routed)           0.000     4.759    FSM2/eval_FSM3/sum0__0/DSP_ALU.ALU_OUT<3>
+    DSP48E2_X7Y69        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[3]_P[3])
+                                                      0.109     4.868 r  FSM2/eval_FSM3/sum0__0/DSP_OUTPUT_INST/P[3]
+                         net (fo=3, routed)           0.525     5.393    FSM2/eval_FSM3/sum0__0_n_102
+    SLICE_X29Y170        LUT2 (Prop_F6LUT_SLICEM_I0_O)
+                                                      0.123     5.516 r  FSM2/eval_FSM3/acc[23]_i_6/O
+                         net (fo=1, routed)           0.022     5.538    FSM2/eval_FSM3/acc[23]_i_6_n_0
+    SLICE_X29Y170        CARRY8 (Prop_CARRY8_SLICEM_S[5]_CO[7])
+                                                      0.159     5.697 r  FSM2/eval_FSM3/acc_reg[23]_i_2/CO[7]
+                         net (fo=1, routed)           0.026     5.723    FSM2/eval_FSM3/acc_reg[23]_i_2_n_0
+    SLICE_X29Y171        CARRY8 (Prop_CARRY8_SLICEM_CI_O[2])
+                                                      0.067     5.790 r  FSM2/eval_FSM3/acc_reg[31]_i_2/O[2]
+                         net (fo=1, routed)           0.130     5.920    FSM2/eval_FSM3/in13[26]
+    SLICE_X30Y171        LUT2 (Prop_C5LUT_SLICEL_I1_O)
+                                                      0.136     6.056 r  FSM2/eval_FSM3/acc[26]_i_1/O
+                         net (fo=1, routed)           0.016     6.072    FSM2/eval_FSM3/acc[26]_i_1_n_0
+    SLICE_X30Y171        FDCE                                         r  FSM2/eval_FSM3/acc_reg[26]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+    AB6                                               0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.330    10.330 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000    10.330    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.330 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.287    10.617    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.641 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.021    11.662    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X30Y171        FDCE                                         r  FSM2/eval_FSM3/acc_reg[26]/C
+                         clock pessimism              0.358    12.020    
+                         clock uncertainty           -0.035    11.984    
+    SLICE_X30Y171        FDCE (Setup_CFF2_SLICEL_C_D)
+                                                      0.025    12.009    FSM2/eval_FSM3/acc_reg[26]
+  -------------------------------------------------------------------
+                         required time                         12.009    
+                         arrival time                          -6.072    
+  -------------------------------------------------------------------
+                         slack                                  5.937    
+
+Slack (MET) :             5.943ns  (required time - arrival time)
+  Source:                 FSM2/eval_FSM3/x_val_reg[13]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/eval_FSM3/acc_reg[27]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.983ns  (logic 2.761ns (69.311%)  route 1.222ns (30.689%))
+  Logic Levels:           12  (CARRY8=2 DSP_A_B_DATA=1 DSP_ALU=2 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=2 DSP_PREADD_DATA=1 LUT2=2)
+  Clock Path Skew:        -0.063ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.662ns = ( 11.662 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.083ns
+    Clock Pessimism Removal (CPR):    0.358ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.151ns (routing 0.170ns, distribution 0.981ns)
+  Clock Net Delay (Destination): 1.021ns (routing 0.155ns, distribution 0.866ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.581     0.581 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.581    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.581 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.323     0.904    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.932 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.151     2.083    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X27Y171        FDCE                                         r  FSM2/eval_FSM3/x_val_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X27Y171        FDCE (Prop_CFF2_SLICEL_C_Q)
+                                                      0.080     2.163 f  FSM2/eval_FSM3/x_val_reg[13]/Q
+                         net (fo=1, routed)           0.464     2.627    FSM2/eval_FSM3/sum0/B[13]
+    DSP48E2_X7Y68        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_B[13]_B2_DATA[13])
+                                                      0.151     2.778 r  FSM2/eval_FSM3/sum0/DSP_A_B_DATA_INST/B2_DATA[13]
+                         net (fo=1, routed)           0.000     2.778    FSM2/eval_FSM3/sum0/DSP_A_B_DATA.B2_DATA<13>
+    DSP48E2_X7Y68        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_B2_DATA[13]_B2B1[13])
+                                                      0.073     2.851 r  FSM2/eval_FSM3/sum0/DSP_PREADD_DATA_INST/B2B1[13]
+                         net (fo=1, routed)           0.000     2.851    FSM2/eval_FSM3/sum0/DSP_PREADD_DATA.B2B1<13>
+    DSP48E2_X7Y68        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_B2B1[13]_V[41])
+                                                      0.609     3.460 f  FSM2/eval_FSM3/sum0/DSP_MULTIPLIER_INST/V[41]
+                         net (fo=1, routed)           0.000     3.460    FSM2/eval_FSM3/sum0/DSP_MULTIPLIER.V<41>
+    DSP48E2_X7Y68        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_V[41]_V_DATA[41])
+                                                      0.046     3.506 r  FSM2/eval_FSM3/sum0/DSP_M_DATA_INST/V_DATA[41]
+                         net (fo=1, routed)           0.000     3.506    FSM2/eval_FSM3/sum0/DSP_M_DATA.V_DATA<41>
+    DSP48E2_X7Y68        DSP_ALU (Prop_DSP_ALU_DSP48E2_V_DATA[41]_ALU_OUT[47])
+                                                      0.571     4.077 f  FSM2/eval_FSM3/sum0/DSP_ALU_INST/ALU_OUT[47]
+                         net (fo=1, routed)           0.000     4.077    FSM2/eval_FSM3/sum0/DSP_ALU.ALU_OUT<47>
+    DSP48E2_X7Y68        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[47]_PCOUT[47])
+                                                      0.122     4.199 r  FSM2/eval_FSM3/sum0/DSP_OUTPUT_INST/PCOUT[47]
+                         net (fo=1, routed)           0.014     4.213    FSM2/eval_FSM3/sum0__0/PCIN[47]
+    DSP48E2_X7Y69        DSP_ALU (Prop_DSP_ALU_DSP48E2_PCIN[47]_ALU_OUT[3])
+                                                      0.546     4.759 f  FSM2/eval_FSM3/sum0__0/DSP_ALU_INST/ALU_OUT[3]
+                         net (fo=1, routed)           0.000     4.759    FSM2/eval_FSM3/sum0__0/DSP_ALU.ALU_OUT<3>
+    DSP48E2_X7Y69        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[3]_P[3])
+                                                      0.109     4.868 r  FSM2/eval_FSM3/sum0__0/DSP_OUTPUT_INST/P[3]
+                         net (fo=3, routed)           0.525     5.393    FSM2/eval_FSM3/sum0__0_n_102
+    SLICE_X29Y170        LUT2 (Prop_F6LUT_SLICEM_I0_O)
+                                                      0.123     5.516 r  FSM2/eval_FSM3/acc[23]_i_6/O
+                         net (fo=1, routed)           0.022     5.538    FSM2/eval_FSM3/acc[23]_i_6_n_0
+    SLICE_X29Y170        CARRY8 (Prop_CARRY8_SLICEM_S[5]_CO[7])
+                                                      0.159     5.697 r  FSM2/eval_FSM3/acc_reg[23]_i_2/CO[7]
+                         net (fo=1, routed)           0.026     5.723    FSM2/eval_FSM3/acc_reg[23]_i_2_n_0
+    SLICE_X29Y171        CARRY8 (Prop_CARRY8_SLICEM_CI_O[3])
+                                                      0.082     5.805 r  FSM2/eval_FSM3/acc_reg[31]_i_2/O[3]
+                         net (fo=1, routed)           0.122     5.927    FSM2/eval_FSM3/in13[27]
+    SLICE_X30Y171        LUT2 (Prop_B6LUT_SLICEL_I1_O)
+                                                      0.090     6.017 r  FSM2/eval_FSM3/acc[27]_i_1/O
+                         net (fo=1, routed)           0.049     6.066    FSM2/eval_FSM3/acc[27]_i_1_n_0
+    SLICE_X30Y171        FDCE                                         r  FSM2/eval_FSM3/acc_reg[27]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+    AB6                                               0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.330    10.330 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000    10.330    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.330 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.287    10.617    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.641 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.021    11.662    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X30Y171        FDCE                                         r  FSM2/eval_FSM3/acc_reg[27]/C
+                         clock pessimism              0.358    12.020    
+                         clock uncertainty           -0.035    11.984    
+    SLICE_X30Y171        FDCE (Setup_BFF_SLICEL_C_D)
+                                                      0.025    12.009    FSM2/eval_FSM3/acc_reg[27]
+  -------------------------------------------------------------------
+                         required time                         12.009    
+                         arrival time                          -6.066    
+  -------------------------------------------------------------------
+                         slack                                  5.943    
+
+Slack (MET) :             5.965ns  (required time - arrival time)
+  Source:                 FSM2/eval_FSM3/x_val_reg[13]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/eval_FSM3/acc_reg[24]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.963ns  (logic 2.712ns (68.425%)  route 1.251ns (31.575%))
+  Logic Levels:           12  (CARRY8=2 DSP_A_B_DATA=1 DSP_ALU=2 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=2 DSP_PREADD_DATA=1 LUT2=2)
+  Clock Path Skew:        -0.061ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.664ns = ( 11.664 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.083ns
+    Clock Pessimism Removal (CPR):    0.358ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.151ns (routing 0.170ns, distribution 0.981ns)
+  Clock Net Delay (Destination): 1.023ns (routing 0.155ns, distribution 0.868ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.581     0.581 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.581    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.581 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.323     0.904    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.932 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.151     2.083    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X27Y171        FDCE                                         r  FSM2/eval_FSM3/x_val_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X27Y171        FDCE (Prop_CFF2_SLICEL_C_Q)
+                                                      0.080     2.163 f  FSM2/eval_FSM3/x_val_reg[13]/Q
+                         net (fo=1, routed)           0.464     2.627    FSM2/eval_FSM3/sum0/B[13]
+    DSP48E2_X7Y68        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_B[13]_B2_DATA[13])
+                                                      0.151     2.778 r  FSM2/eval_FSM3/sum0/DSP_A_B_DATA_INST/B2_DATA[13]
+                         net (fo=1, routed)           0.000     2.778    FSM2/eval_FSM3/sum0/DSP_A_B_DATA.B2_DATA<13>
+    DSP48E2_X7Y68        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_B2_DATA[13]_B2B1[13])
+                                                      0.073     2.851 r  FSM2/eval_FSM3/sum0/DSP_PREADD_DATA_INST/B2B1[13]
+                         net (fo=1, routed)           0.000     2.851    FSM2/eval_FSM3/sum0/DSP_PREADD_DATA.B2B1<13>
+    DSP48E2_X7Y68        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_B2B1[13]_V[41])
+                                                      0.609     3.460 f  FSM2/eval_FSM3/sum0/DSP_MULTIPLIER_INST/V[41]
+                         net (fo=1, routed)           0.000     3.460    FSM2/eval_FSM3/sum0/DSP_MULTIPLIER.V<41>
+    DSP48E2_X7Y68        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_V[41]_V_DATA[41])
+                                                      0.046     3.506 r  FSM2/eval_FSM3/sum0/DSP_M_DATA_INST/V_DATA[41]
+                         net (fo=1, routed)           0.000     3.506    FSM2/eval_FSM3/sum0/DSP_M_DATA.V_DATA<41>
+    DSP48E2_X7Y68        DSP_ALU (Prop_DSP_ALU_DSP48E2_V_DATA[41]_ALU_OUT[47])
+                                                      0.571     4.077 f  FSM2/eval_FSM3/sum0/DSP_ALU_INST/ALU_OUT[47]
+                         net (fo=1, routed)           0.000     4.077    FSM2/eval_FSM3/sum0/DSP_ALU.ALU_OUT<47>
+    DSP48E2_X7Y68        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[47]_PCOUT[47])
+                                                      0.122     4.199 r  FSM2/eval_FSM3/sum0/DSP_OUTPUT_INST/PCOUT[47]
+                         net (fo=1, routed)           0.014     4.213    FSM2/eval_FSM3/sum0__0/PCIN[47]
+    DSP48E2_X7Y69        DSP_ALU (Prop_DSP_ALU_DSP48E2_PCIN[47]_ALU_OUT[3])
+                                                      0.546     4.759 f  FSM2/eval_FSM3/sum0__0/DSP_ALU_INST/ALU_OUT[3]
+                         net (fo=1, routed)           0.000     4.759    FSM2/eval_FSM3/sum0__0/DSP_ALU.ALU_OUT<3>
+    DSP48E2_X7Y69        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[3]_P[3])
+                                                      0.109     4.868 r  FSM2/eval_FSM3/sum0__0/DSP_OUTPUT_INST/P[3]
+                         net (fo=3, routed)           0.525     5.393    FSM2/eval_FSM3/sum0__0_n_102
+    SLICE_X29Y170        LUT2 (Prop_F6LUT_SLICEM_I0_O)
+                                                      0.123     5.516 r  FSM2/eval_FSM3/acc[23]_i_6/O
+                         net (fo=1, routed)           0.022     5.538    FSM2/eval_FSM3/acc[23]_i_6_n_0
+    SLICE_X29Y170        CARRY8 (Prop_CARRY8_SLICEM_S[5]_CO[7])
+                                                      0.159     5.697 r  FSM2/eval_FSM3/acc_reg[23]_i_2/CO[7]
+                         net (fo=1, routed)           0.026     5.723    FSM2/eval_FSM3/acc_reg[23]_i_2_n_0
+    SLICE_X29Y171        CARRY8 (Prop_CARRY8_SLICEM_CI_O[0])
+                                                      0.056     5.779 r  FSM2/eval_FSM3/acc_reg[31]_i_2/O[0]
+                         net (fo=1, routed)           0.184     5.963    FSM2/eval_FSM3/in13[24]
+    SLICE_X30Y171        LUT2 (Prop_G5LUT_SLICEL_I1_O)
+                                                      0.067     6.030 r  FSM2/eval_FSM3/acc[24]_i_1/O
+                         net (fo=1, routed)           0.016     6.046    FSM2/eval_FSM3/acc[24]_i_1_n_0
+    SLICE_X30Y171        FDCE                                         r  FSM2/eval_FSM3/acc_reg[24]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+    AB6                                               0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.330    10.330 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000    10.330    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.330 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.287    10.617    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.641 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.023    11.664    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X30Y171        FDCE                                         r  FSM2/eval_FSM3/acc_reg[24]/C
+                         clock pessimism              0.358    12.022    
+                         clock uncertainty           -0.035    11.986    
+    SLICE_X30Y171        FDCE (Setup_GFF2_SLICEL_C_D)
+                                                      0.025    12.011    FSM2/eval_FSM3/acc_reg[24]
+  -------------------------------------------------------------------
+                         required time                         12.011    
+                         arrival time                          -6.046    
+  -------------------------------------------------------------------
+                         slack                                  5.965    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.043ns  (arrival time - required time)
+  Source:                 FSM2/load_FSM3/FSM_onehot_state_reg[2]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/load_FSM3/FSM_onehot_state_reg[3]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.234ns  (logic 0.058ns (24.806%)  route 0.176ns (75.194%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.131ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.090ns
+    Source Clock Delay      (SCD):    1.653ns
+    Clock Pessimism Removal (CPR):    0.306ns
+  Clock Net Delay (Source):      1.012ns (routing 0.155ns, distribution 0.857ns)
+  Clock Net Delay (Destination): 1.158ns (routing 0.170ns, distribution 0.988ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.330     0.330 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.330    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.330 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.287     0.617    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.641 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.012     1.653    FSM2/load_FSM3/clk_IBUF_BUFG
+    SLICE_X25Y182        FDCE                                         r  FSM2/load_FSM3/FSM_onehot_state_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X25Y182        FDCE (Prop_EFF_SLICEM_C_Q)
+                                                      0.058     1.711 r  FSM2/load_FSM3/FSM_onehot_state_reg[2]/Q
+                         net (fo=18, routed)          0.176     1.887    FSM2/load_FSM3/next_temp_reg_one
+    SLICE_X25Y177        FDCE                                         r  FSM2/load_FSM3/FSM_onehot_state_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.581     0.581 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.581    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.581 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.323     0.904    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.932 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.158     2.090    FSM2/load_FSM3/clk_IBUF_BUFG
+    SLICE_X25Y177        FDCE                                         r  FSM2/load_FSM3/FSM_onehot_state_reg[3]/C
+                         clock pessimism             -0.306     1.784    
+    SLICE_X25Y177        FDCE (Hold_EFF_SLICEM_C_D)
+                                                      0.060     1.844    FSM2/load_FSM3/FSM_onehot_state_reg[3]
+  -------------------------------------------------------------------
+                         required time                         -1.844    
+                         arrival time                           1.887    
+  -------------------------------------------------------------------
+                         slack                                  0.043    
+
+Slack (MET) :             0.046ns  (arrival time - required time)
+  Source:                 FSM2/load_FSM3/counter_reg[2]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/load_FSM3/counter_reg[3]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.099ns  (logic 0.060ns (60.791%)  route 0.039ns (39.209%))
+  Logic Levels:           1  (LUT5=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.345ns
+    Source Clock Delay      (SCD):    1.026ns
+    Clock Pessimism Removal (CPR):    0.313ns
+  Clock Net Delay (Source):      0.650ns (routing 0.096ns, distribution 0.554ns)
+  Clock Net Delay (Destination): 0.744ns (routing 0.108ns, distribution 0.636ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.215     0.215 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.215    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.215 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.144     0.359    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.376 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         0.650     1.026    FSM2/load_FSM3/clk_IBUF_BUFG
+    SLICE_X25Y183        FDCE                                         r  FSM2/load_FSM3/counter_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X25Y183        FDCE (Prop_BFF_SLICEM_C_Q)
+                                                      0.038     1.064 r  FSM2/load_FSM3/counter_reg[2]/Q
+                         net (fo=8, routed)           0.031     1.095    FSM2/load_FSM3/counter[2]
+    SLICE_X25Y183        LUT5 (Prop_B5LUT_SLICEM_I3_O)
+                                                      0.022     1.117 r  FSM2/load_FSM3/counter[3]_i_2/O
+                         net (fo=1, routed)           0.008     1.125    FSM2/load_FSM3/counter[3]_i_2_n_0
+    SLICE_X25Y183        FDCE                                         r  FSM2/load_FSM3/counter_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.401     0.401 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.401    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.401 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.181     0.582    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.601 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         0.744     1.345    FSM2/load_FSM3/clk_IBUF_BUFG
+    SLICE_X25Y183        FDCE                                         r  FSM2/load_FSM3/counter_reg[3]/C
+                         clock pessimism             -0.313     1.032    
+    SLICE_X25Y183        FDCE (Hold_BFF2_SLICEM_C_D)
+                                                      0.047     1.079    FSM2/load_FSM3/counter_reg[3]
+  -------------------------------------------------------------------
+                         required time                         -1.079    
+                         arrival time                           1.125    
+  -------------------------------------------------------------------
+                         slack                                  0.046    
+
+Slack (MET) :             0.048ns  (arrival time - required time)
+  Source:                 FSM2/A_reg[2]_rep/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/CV/ram_reg_0_7_127_127/DP/WADR2
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.293ns  (logic 0.059ns (20.120%)  route 0.234ns (79.880%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.155ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.110ns
+    Source Clock Delay      (SCD):    1.649ns
+    Clock Pessimism Removal (CPR):    0.306ns
+  Clock Net Delay (Source):      1.008ns (routing 0.155ns, distribution 0.853ns)
+  Clock Net Delay (Destination): 1.178ns (routing 0.170ns, distribution 1.008ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.330     0.330 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.330    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.330 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.287     0.617    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.641 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.008     1.649    FSM2/clk_IBUF_BUFG
+    SLICE_X25Y180        FDCE                                         r  FSM2/A_reg[2]_rep/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X25Y180        FDCE (Prop_HFF2_SLICEM_C_Q)
+                                                      0.059     1.708 r  FSM2/A_reg[2]_rep/Q
+                         net (fo=195, routed)         0.234     1.942    FSM2/CV/ram_reg_0_7_127_127/A2
+    SLICE_X24Y174        RAMD32                                       r  FSM2/CV/ram_reg_0_7_127_127/DP/WADR2
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.581     0.581 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.581    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.581 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.323     0.904    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.932 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.178     2.110    FSM2/CV/ram_reg_0_7_127_127/WCLK
+    SLICE_X24Y174        RAMD32                                       r  FSM2/CV/ram_reg_0_7_127_127/DP/CLK
+                         clock pessimism             -0.306     1.804    
+    SLICE_X24Y174        RAMD32 (Hold_G6LUT_SLICEM_CLK_WADR2)
+                                                      0.090     1.894    FSM2/CV/ram_reg_0_7_127_127/DP
+  -------------------------------------------------------------------
+                         required time                         -1.894    
+                         arrival time                           1.942    
+  -------------------------------------------------------------------
+                         slack                                  0.048    
+
+Slack (MET) :             0.048ns  (arrival time - required time)
+  Source:                 FSM2/A_reg[2]_rep/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/CV/ram_reg_0_7_127_127/SP/WADR2
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.293ns  (logic 0.059ns (20.120%)  route 0.234ns (79.880%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.155ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.110ns
+    Source Clock Delay      (SCD):    1.649ns
+    Clock Pessimism Removal (CPR):    0.306ns
+  Clock Net Delay (Source):      1.008ns (routing 0.155ns, distribution 0.853ns)
+  Clock Net Delay (Destination): 1.178ns (routing 0.170ns, distribution 1.008ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.330     0.330 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.330    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.330 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.287     0.617    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.641 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.008     1.649    FSM2/clk_IBUF_BUFG
+    SLICE_X25Y180        FDCE                                         r  FSM2/A_reg[2]_rep/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X25Y180        FDCE (Prop_HFF2_SLICEM_C_Q)
+                                                      0.059     1.708 r  FSM2/A_reg[2]_rep/Q
+                         net (fo=195, routed)         0.234     1.942    FSM2/CV/ram_reg_0_7_127_127/A2
+    SLICE_X24Y174        RAMD32                                       r  FSM2/CV/ram_reg_0_7_127_127/SP/WADR2
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.581     0.581 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.581    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.581 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.323     0.904    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.932 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         1.178     2.110    FSM2/CV/ram_reg_0_7_127_127/WCLK
+    SLICE_X24Y174        RAMD32                                       r  FSM2/CV/ram_reg_0_7_127_127/SP/CLK
+                         clock pessimism             -0.306     1.804    
+    SLICE_X24Y174        RAMD32 (Hold_H6LUT_SLICEM_CLK_WADR2)
+                                                      0.090     1.894    FSM2/CV/ram_reg_0_7_127_127/SP
+  -------------------------------------------------------------------
+                         required time                         -1.894    
+                         arrival time                           1.942    
+  -------------------------------------------------------------------
+                         slack                                  0.048    
+
+Slack (MET) :             0.049ns  (arrival time - required time)
+  Source:                 FSM2/eval_FSM3/FSM_onehot_state_reg[2]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/eval_FSM3/FSM_onehot_state_reg[1]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.117ns  (logic 0.052ns (44.287%)  route 0.065ns (55.713%))
+  Logic Levels:           1  (LUT6=1)
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.346ns
+    Source Clock Delay      (SCD):    1.026ns
+    Clock Pessimism Removal (CPR):    0.298ns
+  Clock Net Delay (Source):      0.650ns (routing 0.096ns, distribution 0.554ns)
+  Clock Net Delay (Destination): 0.745ns (routing 0.108ns, distribution 0.637ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.215     0.215 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.215    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.215 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.144     0.359    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.376 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         0.650     1.026    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X24Y182        FDCE                                         r  FSM2/eval_FSM3/FSM_onehot_state_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X24Y182        FDCE (Prop_EFF_SLICEM_C_Q)
+                                                      0.038     1.064 r  FSM2/eval_FSM3/FSM_onehot_state_reg[2]/Q
+                         net (fo=32, routed)          0.044     1.108    FSM2/eval_FSM3/FSM_onehot_state_reg_n_0_[2]
+    SLICE_X24Y183        LUT6 (Prop_B6LUT_SLICEM_I1_O)
+                                                      0.014     1.122 r  FSM2/eval_FSM3/FSM_onehot_state[1]_i_1__0/O
+                         net (fo=1, routed)           0.021     1.143    FSM2/eval_FSM3/FSM_onehot_state[1]_i_1__0_n_0
+    SLICE_X24Y183        FDCE                                         r  FSM2/eval_FSM3/FSM_onehot_state_reg[1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.401     0.401 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.401    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.401 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.181     0.582    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.601 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         0.745     1.346    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X24Y183        FDCE                                         r  FSM2/eval_FSM3/FSM_onehot_state_reg[1]/C
+                         clock pessimism             -0.298     1.048    
+    SLICE_X24Y183        FDCE (Hold_BFF_SLICEM_C_D)
+                                                      0.046     1.094    FSM2/eval_FSM3/FSM_onehot_state_reg[1]
+  -------------------------------------------------------------------
+                         required time                         -1.094    
+                         arrival time                           1.143    
+  -------------------------------------------------------------------
+                         slack                                  0.049    
+
+Slack (MET) :             0.054ns  (arrival time - required time)
+  Source:                 FSM2/cv_valid_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/cv_valid_reg[4]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.106ns  (logic 0.052ns (49.204%)  route 0.054ns (50.796%))
+  Logic Levels:           1  (LUT5=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.357ns
+    Source Clock Delay      (SCD):    1.037ns
+    Clock Pessimism Removal (CPR):    0.315ns
+  Clock Net Delay (Source):      0.661ns (routing 0.096ns, distribution 0.565ns)
+  Clock Net Delay (Destination): 0.757ns (routing 0.108ns, distribution 0.649ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.215     0.215 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.215    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.215 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.144     0.359    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.376 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         0.661     1.037    FSM2/clk_IBUF_BUFG
+    SLICE_X25Y181        FDCE                                         r  FSM2/cv_valid_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X25Y181        FDCE (Prop_CFF_SLICEM_C_Q)
+                                                      0.038     1.075 r  FSM2/cv_valid_reg[4]/Q
+                         net (fo=2, routed)           0.030     1.104    FSM2/load_FSM3/cv_valid_reg[4]
+    SLICE_X25Y181        LUT5 (Prop_C6LUT_SLICEM_I4_O)
+                                                      0.014     1.118 r  FSM2/load_FSM3/cv_valid[4]_i_1/O
+                         net (fo=1, routed)           0.024     1.142    FSM2/load_FSM3_n_142
+    SLICE_X25Y181        FDCE                                         r  FSM2/cv_valid_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.401     0.401 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.401    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.401 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.181     0.582    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.601 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         0.757     1.357    FSM2/clk_IBUF_BUFG
+    SLICE_X25Y181        FDCE                                         r  FSM2/cv_valid_reg[4]/C
+                         clock pessimism             -0.315     1.043    
+    SLICE_X25Y181        FDCE (Hold_CFF_SLICEM_C_D)
+                                                      0.046     1.089    FSM2/cv_valid_reg[4]
+  -------------------------------------------------------------------
+                         required time                         -1.089    
+                         arrival time                           1.142    
+  -------------------------------------------------------------------
+                         slack                                  0.054    
+
+Slack (MET) :             0.054ns  (arrival time - required time)
+  Source:                 FSM2/eval_FSM3/counter_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/eval_FSM3/counter_reg[1]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.107ns  (logic 0.072ns (67.423%)  route 0.035ns (32.577%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.331ns
+    Source Clock Delay      (SCD):    1.015ns
+    Clock Pessimism Removal (CPR):    0.310ns
+  Clock Net Delay (Source):      0.639ns (routing 0.096ns, distribution 0.543ns)
+  Clock Net Delay (Destination): 0.730ns (routing 0.108ns, distribution 0.622ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.215     0.215 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.215    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.215 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.144     0.359    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.376 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         0.639     1.015    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X23Y187        FDCE                                         r  FSM2/eval_FSM3/counter_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X23Y187        FDCE (Prop_DFF_SLICEL_C_Q)
+                                                      0.039     1.054 r  FSM2/eval_FSM3/counter_reg[0]/Q
+                         net (fo=6, routed)           0.029     1.083    FSM2/eval_FSM3/counter[0]
+    SLICE_X23Y187        LUT3 (Prop_D5LUT_SLICEL_I2_O)
+                                                      0.033     1.116 r  FSM2/eval_FSM3/counter[1]_i_1__0/O
+                         net (fo=1, routed)           0.006     1.122    FSM2/eval_FSM3/counter[1]_i_1__0_n_0
+    SLICE_X23Y187        FDCE                                         r  FSM2/eval_FSM3/counter_reg[1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.401     0.401 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.401    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.401 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.181     0.582    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.601 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         0.730     1.331    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X23Y187        FDCE                                         r  FSM2/eval_FSM3/counter_reg[1]/C
+                         clock pessimism             -0.310     1.021    
+    SLICE_X23Y187        FDCE (Hold_DFF2_SLICEL_C_D)
+                                                      0.047     1.068    FSM2/eval_FSM3/counter_reg[1]
+  -------------------------------------------------------------------
+                         required time                         -1.068    
+                         arrival time                           1.122    
+  -------------------------------------------------------------------
+                         slack                                  0.054    
+
+Slack (MET) :             0.054ns  (arrival time - required time)
+  Source:                 FSM2/eval_FSM3/counter_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/eval_FSM3/counter_reg[3]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.107ns  (logic 0.072ns (67.423%)  route 0.035ns (32.577%))
+  Logic Levels:           1  (LUT5=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.331ns
+    Source Clock Delay      (SCD):    1.015ns
+    Clock Pessimism Removal (CPR):    0.310ns
+  Clock Net Delay (Source):      0.639ns (routing 0.096ns, distribution 0.543ns)
+  Clock Net Delay (Destination): 0.730ns (routing 0.108ns, distribution 0.622ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.215     0.215 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.215    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.215 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.144     0.359    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.376 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         0.639     1.015    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X23Y187        FDCE                                         r  FSM2/eval_FSM3/counter_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X23Y187        FDCE (Prop_DFF_SLICEL_C_Q)
+                                                      0.039     1.054 r  FSM2/eval_FSM3/counter_reg[0]/Q
+                         net (fo=6, routed)           0.029     1.083    FSM2/eval_FSM3/counter[0]
+    SLICE_X23Y187        LUT5 (Prop_C5LUT_SLICEL_I2_O)
+                                                      0.033     1.116 r  FSM2/eval_FSM3/counter[3]_i_1__0/O
+                         net (fo=1, routed)           0.006     1.122    FSM2/eval_FSM3/counter[3]_i_1__0_n_0
+    SLICE_X23Y187        FDCE                                         r  FSM2/eval_FSM3/counter_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.401     0.401 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.401    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.401 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.181     0.582    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.601 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         0.730     1.331    FSM2/eval_FSM3/clk_IBUF_BUFG
+    SLICE_X23Y187        FDCE                                         r  FSM2/eval_FSM3/counter_reg[3]/C
+                         clock pessimism             -0.310     1.021    
+    SLICE_X23Y187        FDCE (Hold_CFF2_SLICEL_C_D)
+                                                      0.047     1.068    FSM2/eval_FSM3/counter_reg[3]
+  -------------------------------------------------------------------
+                         required time                         -1.068    
+                         arrival time                           1.122    
+  -------------------------------------------------------------------
+                         slack                                  0.054    
+
+Slack (MET) :             0.054ns  (arrival time - required time)
+  Source:                 FSM2/load_FSM3/FSM_onehot_state_reg[0]/C
+                            (rising edge-triggered cell FDPE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/load_FSM3/FSM_onehot_state_reg[1]/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.106ns  (logic 0.053ns (50.028%)  route 0.053ns (49.972%))
+  Logic Levels:           1  (LUT6=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.357ns
+    Source Clock Delay      (SCD):    1.037ns
+    Clock Pessimism Removal (CPR):    0.315ns
+  Clock Net Delay (Source):      0.661ns (routing 0.096ns, distribution 0.565ns)
+  Clock Net Delay (Destination): 0.757ns (routing 0.108ns, distribution 0.649ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.215     0.215 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.215    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.215 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.144     0.359    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.376 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         0.661     1.037    FSM2/load_FSM3/clk_IBUF_BUFG
+    SLICE_X25Y182        FDPE                                         r  FSM2/load_FSM3/FSM_onehot_state_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X25Y182        FDPE (Prop_DFF_SLICEM_C_Q)
+                                                      0.039     1.076 r  FSM2/load_FSM3/FSM_onehot_state_reg[0]/Q
+                         net (fo=3, routed)           0.029     1.105    FSM2/load_FSM3/FSM_onehot_state_reg_n_0_[0]
+    SLICE_X25Y182        LUT6 (Prop_C6LUT_SLICEM_I3_O)
+                                                      0.014     1.119 r  FSM2/load_FSM3/FSM_onehot_state[1]_i_1/O
+                         net (fo=1, routed)           0.024     1.143    FSM2/load_FSM3/FSM_onehot_state[1]_i_1_n_0
+    SLICE_X25Y182        FDCE                                         r  FSM2/load_FSM3/FSM_onehot_state_reg[1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.401     0.401 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.401    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.401 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.181     0.582    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.601 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         0.757     1.357    FSM2/load_FSM3/clk_IBUF_BUFG
+    SLICE_X25Y182        FDCE                                         r  FSM2/load_FSM3/FSM_onehot_state_reg[1]/C
+                         clock pessimism             -0.315     1.043    
+    SLICE_X25Y182        FDCE (Hold_CFF_SLICEM_C_D)
+                                                      0.046     1.089    FSM2/load_FSM3/FSM_onehot_state_reg[1]
+  -------------------------------------------------------------------
+                         required time                         -1.089    
+                         arrival time                           1.143    
+  -------------------------------------------------------------------
+                         slack                                  0.054    
+
+Slack (MET) :             0.056ns  (arrival time - required time)
+  Source:                 FSM2/load_FSM3/FSM_onehot_state_reg[0]/C
+                            (rising edge-triggered cell FDPE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            FSM2/load_FSM3/FSM_onehot_state_reg[0]/D
+                            (rising edge-triggered cell FDPE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.108ns  (logic 0.053ns (49.101%)  route 0.055ns (50.899%))
+  Logic Levels:           1  (LUT6=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.357ns
+    Source Clock Delay      (SCD):    1.037ns
+    Clock Pessimism Removal (CPR):    0.315ns
+  Clock Net Delay (Source):      0.661ns (routing 0.096ns, distribution 0.565ns)
+  Clock Net Delay (Destination): 0.757ns (routing 0.108ns, distribution 0.649ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.215     0.215 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.215    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.215 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.144     0.359    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.376 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         0.661     1.037    FSM2/load_FSM3/clk_IBUF_BUFG
+    SLICE_X25Y182        FDPE                                         r  FSM2/load_FSM3/FSM_onehot_state_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X25Y182        FDPE (Prop_DFF_SLICEM_C_Q)
+                                                      0.039     1.076 r  FSM2/load_FSM3/FSM_onehot_state_reg[0]/Q
+                         net (fo=3, routed)           0.029     1.105    FSM2/load_FSM3/FSM_onehot_state_reg_n_0_[0]
+    SLICE_X25Y182        LUT6 (Prop_D6LUT_SLICEM_I5_O)
+                                                      0.014     1.119 r  FSM2/load_FSM3/FSM_onehot_state[0]_i_1/O
+                         net (fo=1, routed)           0.026     1.145    FSM2/load_FSM3/FSM_onehot_state[0]_i_1_n_0
+    SLICE_X25Y182        FDPE                                         r  FSM2/load_FSM3/FSM_onehot_state_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+    AB6                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk_IBUF_inst/I
+    AB6                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.401     0.401 r  clk_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.401    clk_IBUF_inst/OUT
+    AB6                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.401 r  clk_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.181     0.582    clk_IBUF
+    BUFGCE_X0Y95         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.601 r  clk_IBUF_BUFG_inst/O
+    X1Y3 (CLOCK_ROOT)    net (fo=541, routed)         0.757     1.357    FSM2/load_FSM3/clk_IBUF_BUFG
+    SLICE_X25Y182        FDPE                                         r  FSM2/load_FSM3/FSM_onehot_state_reg[0]/C
+                         clock pessimism             -0.315     1.043    
+    SLICE_X25Y182        FDPE (Hold_DFF_SLICEM_C_D)
+                                                      0.046     1.089    FSM2/load_FSM3/FSM_onehot_state_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -1.089    
+                         arrival time                           1.145    
+  -------------------------------------------------------------------
+                         slack                                  0.056    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { clk }
+
+Check Type        Corner  Lib Pin     Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location       Pin
+Min Period        n/a     BUFGCE/I    n/a            1.290         10.000      8.710      BUFGCE_X0Y95   clk_IBUF_BUFG_inst/I
+Min Period        n/a     RAMD32/CLK  n/a            1.064         10.000      8.936      SLICE_X25Y170  FSM2/CV/ram_reg_0_7_0_0/DP/CLK
+Min Period        n/a     RAMD32/CLK  n/a            1.064         10.000      8.936      SLICE_X25Y170  FSM2/CV/ram_reg_0_7_0_0/SP/CLK
+Min Period        n/a     RAMD32/CLK  n/a            1.064         10.000      8.936      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_100_100/DP/CLK
+Min Period        n/a     RAMD32/CLK  n/a            1.064         10.000      8.936      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_100_100/SP/CLK
+Min Period        n/a     RAMD32/CLK  n/a            1.064         10.000      8.936      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_101_101/DP/CLK
+Min Period        n/a     RAMD32/CLK  n/a            1.064         10.000      8.936      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_101_101/SP/CLK
+Min Period        n/a     RAMD32/CLK  n/a            1.064         10.000      8.936      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_102_102/DP/CLK
+Min Period        n/a     RAMD32/CLK  n/a            1.064         10.000      8.936      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_102_102/SP/CLK
+Min Period        n/a     RAMD32/CLK  n/a            1.064         10.000      8.936      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_103_103/DP/CLK
+Low Pulse Width   Slow    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y170  FSM2/CV/ram_reg_0_7_0_0/DP/CLK
+Low Pulse Width   Fast    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y170  FSM2/CV/ram_reg_0_7_0_0/DP/CLK
+Low Pulse Width   Slow    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y170  FSM2/CV/ram_reg_0_7_0_0/SP/CLK
+Low Pulse Width   Fast    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y170  FSM2/CV/ram_reg_0_7_0_0/SP/CLK
+Low Pulse Width   Slow    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_100_100/DP/CLK
+Low Pulse Width   Fast    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_100_100/DP/CLK
+Low Pulse Width   Slow    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_100_100/SP/CLK
+Low Pulse Width   Fast    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_100_100/SP/CLK
+Low Pulse Width   Slow    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_101_101/DP/CLK
+Low Pulse Width   Fast    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_101_101/DP/CLK
+High Pulse Width  Slow    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y170  FSM2/CV/ram_reg_0_7_0_0/DP/CLK
+High Pulse Width  Fast    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y170  FSM2/CV/ram_reg_0_7_0_0/DP/CLK
+High Pulse Width  Slow    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y170  FSM2/CV/ram_reg_0_7_0_0/SP/CLK
+High Pulse Width  Fast    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y170  FSM2/CV/ram_reg_0_7_0_0/SP/CLK
+High Pulse Width  Slow    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_100_100/DP/CLK
+High Pulse Width  Fast    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_100_100/DP/CLK
+High Pulse Width  Slow    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_100_100/SP/CLK
+High Pulse Width  Fast    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_100_100/SP/CLK
+High Pulse Width  Slow    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_101_101/DP/CLK
+High Pulse Width  Fast    RAMD32/CLK  n/a            0.532         5.000       4.468      SLICE_X25Y167  FSM2/CV/ram_reg_0_7_101_101/DP/CLK
+
+
+

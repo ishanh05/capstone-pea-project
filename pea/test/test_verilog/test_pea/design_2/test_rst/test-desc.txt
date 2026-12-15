@@ -1,0 +1,1 @@
+this will thest the rst functionality and make sure it invalidates all cvs

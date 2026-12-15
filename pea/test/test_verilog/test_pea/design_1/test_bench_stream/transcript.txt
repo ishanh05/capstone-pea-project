@@ -1,0 +1,55 @@
+Vivado Simulator v2025.1.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /dept/enee/software/xilinx/2025.1/Vivado/bin/unwrapped/lnx64.o/xelab tb_bench -debug typical -s top 
+Multi-threading is on. Using 70 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.fifo(buffer_size=1024,width=16)
+Compiling module work.fifo(buffer_size=1024,width=32)
+Compiling module work.pea_enable(BUFFER_SIZE_IN=1024,B...
+Compiling module work.single_port_ram
+Compiling module work.stp_load_FSM_3
+Compiling module work.eval_FSM_3
+Compiling module work.pea_firing_state_FSM2
+Compiling module work.pea_invoke_top_module_FSM_1(BUFF...
+Compiling module work.tb_bench
+Built simulation snapshot top
+
+****** xsim v2025.1 (64-bit)
+  **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Mon Dec 14 04:39:46 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/top/xsim_script.tcl
+# xsim {top} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## run all
+Loaded 35 instructions and 748 data tokens
+PEA design_1 benchmark
+instructions        35
+data tokens         748
+firings             70
+outputs             682
+busy cycles         6506  (sum of invoke -> firing_complete)
+end-to-end cycles   6575  (first invoke -> last firing_complete)
+simulated time      first invoke at 1575 ns, last firing_complete at 14725 ns
+elapsed sim time    13150 ns = 6575 cycles x 2 ns testbench clock
+cycles per output   9.64
+busy cycles by mode (firings):
+  decode 140 (35)
+  STP    176 (11)
+  EVP    0 (0)
+  EVB    6182 (22)
+  RST    8 (2)
+$finish called at time : 14726 ns : File "/afs/glue.umd.edu/home/glue/v/z/vzhang13/home/408c_finalproj/team3/test/test_verilog/test_pea/design_1/test_bench_stream/tb_bench.v" Line 444
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Dec 14 04:39:49 2026...

@@ -1,0 +1,5 @@
+Cycle-count test: measures how many clock cycles each EVP and EVB firing
+takes, from invoke to firing complete. Uses an N=4 polynomial at A=0 and an
+N=10 polynomial at A=1, with EVP and EVB at b=1, 4 and 8. Per-firing counts
+and a per-instruction summary are printed to the transcript and written to
+cycles.txt; results go to out.txt as usual.

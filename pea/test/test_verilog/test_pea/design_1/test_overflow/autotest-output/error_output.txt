@@ -1,0 +1,4 @@
+Invalid signed 16-bit value: 70000
+Error on line 2
+Invalid signed 16-bit value: 70000
+Error on line 4

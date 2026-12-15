@@ -1,0 +1,48 @@
+ctrl_source has been fired.
+data_source has been fired.
+Context Mode: 1, Arg1: 0, Arg2: 1
+CTRL: 10a
+pea has been fired.
+ctrl_source has been fired.
+data_source has been fired.
+data_source has been fired.
+data_source has been fired.
+data_source has been fired.
+data_source has been fired.
+data_source has been fired.
+data_source has been fired.
+data_source has been fired.
+data_source has been fired.
+data_source has been fired.
+Context Mode: 2, Arg1: 1, Arg2: 10
+Loaded 0 at 0 in vector 1
+Loaded 0 at 1 in vector 1
+Loaded 0 at 2 in vector 1
+Loaded 0 at 3 in vector 1
+Loaded 0 at 4 in vector 1
+Loaded 0 at 5 in vector 1
+Loaded 0 at 6 in vector 1
+Loaded 0 at 7 in vector 1
+Loaded 0 at 8 in vector 1
+Loaded 0 at 9 in vector 1
+Loaded 1 at 10 in vector 1
+pea has been fired.
+data_source has been fired.
+Context Mode: 1, Arg1: 1, Arg2: 10
+CTRL: 1100
+pea has been fired.
+Context Mode: 3, Arg1: 1, Arg2: 0
+New Sum: 0, Added Value: 0 * 2^0
+New Sum: 0, Added Value: 0 * 2^1
+New Sum: 0, Added Value: 0 * 2^2
+New Sum: 0, Added Value: 0 * 2^3
+New Sum: 0, Added Value: 0 * 2^4
+New Sum: 0, Added Value: 0 * 2^5
+New Sum: 0, Added Value: 0 * 2^6
+New Sum: 0, Added Value: 0 * 2^7
+New Sum: 0, Added Value: 0 * 2^8
+New Sum: 0, Added Value: 0 * 2^9
+New Sum: 1024, Added Value: 1 * 2^10
+pea has been fired.
+result_sink has been fired.
+status_sink has been fired.
