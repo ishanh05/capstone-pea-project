@@ -201,6 +201,11 @@ module tb_basic;
     end
 
     initial begin
+        $dumpfile("../../../../../sim/pea/design_2/wave/basic_wave.vcd");
+        $dumpvars(0, tb_basic);
+    end
+
+    initial begin
         rst = 0;
         invoke = 0;
         next_mode_in = MODE_FETCH;
