@@ -18,17 +18,17 @@ CCV - edit an entry I in coeffivent vector A
 SMU - evaluate the polynomial with coefficents from coefficent vector A with input x multiplied by scalar s
 
 USAGE:                     EXAMPLE:
-STP A, N. x0,...,xn+1      STP 0, 3, 1, 2, 3, 4
-EVP A, x                   EVP 0, 1
-EVB A, b, x0,...,xb        EVB 1, 2, 4, 5
-RST                        RST
-CCV A, I, x                CCV 0, 1, 9
+STP A, N. x0,...,xn+1      STP 0, 3, 1, 2, 3, 4  
+EVP A, x                   EVP 0, 1  
+EVB A, b, x0,...,xb        EVB 1, 2, 4, 5  
+RST                        RST  
+CCV A, I, x                CCV 0, 1, 9  
 SMU A, s, x                SMU 4, 7, 8
 
-# Note:
-0 <= A <= 7
-0 <= N <= 10
-0 <= b <= 31
-0 <= I <= 10
-x, s are 16-bit signed integers
+# Note:  
+0 <= A <= 7  
+0 <= N <= 10  
+0 <= b <= 31  
+0 <= I <= 10  
+x, s are 16-bit signed integers  
 cv, with left index = 0, [1, 2, 3, 4, 0, 6] is equivalent to the polynomial 1 + 2x + 3x^2 + 4x^3 +6x^5
