@@ -448,6 +448,7 @@ module firing_state_FSM2
             start_in_child_eval <= 0;
             rd_control_fifo <= 0;
             done_out <= 0;
+            done_out_rst <= 0;
             result_out <= r_out;
             status_out <= s_out;
         end
@@ -461,6 +462,7 @@ module firing_state_FSM2
             start_in_child_eval <= 0;
             rd_control_fifo <= 0;
             done_out <= 0; 
+            done_out_rst <= 0;
             result_out <= r_out;
             status_out <= s_out;
         end
@@ -479,6 +481,7 @@ module firing_state_FSM2
             start_in_child_eval <= 1;
             rd_control_fifo <= 0;
             done_out <= 0;
+            done_out_rst <= 0;
             result_out <= r_out;
             status_out <= s_out;
             /* Configure and execute nested FSM */
@@ -492,6 +495,7 @@ module firing_state_FSM2
             start_in_child_eval <= 0;
             rd_control_fifo <= 0;
             done_out <= 0;
+            done_out_rst <= 0;
             result_out <= eval_result;
             status_out <= eval_status;
          end
@@ -510,6 +514,7 @@ module firing_state_FSM2
             start_in_child_eval <= 1;
             rd_control_fifo <= 0;
             done_out <= 0;
+            done_out_rst <= 0;
             result_out <= r_out;
             status_out <= s_out;
             /* Configure and execute nested FSM */
@@ -523,6 +528,7 @@ module firing_state_FSM2
             start_in_child_eval <= 0;
             rd_control_fifo <= 0;
             done_out <= 0;
+            done_out_rst <= 0;
             result_out <= eval_result;
             status_out <= eval_status;
          end
@@ -554,6 +560,7 @@ module firing_state_FSM2
             start_in_child_load <= 0;
             start_in_child_eval <= 0;
             rd_control_fifo <= 0;
+            done_out <= 0;
             done_out_rst <= 1;
             result_out <= r_out;
             status_out <= s_out;
@@ -572,6 +579,8 @@ module firing_state_FSM2
             start_in_child_load <= 0;
             start_in_child_eval <= 0;
             rd_control_fifo <= 1;
+            done_out <= 0;
+            done_out_rst <= 0;
             result_out <= r_out;
             status_out <= s_out;
             /* Configure and execute fetch */
@@ -583,6 +592,8 @@ module firing_state_FSM2
             start_in_child_load <= 0;
             start_in_child_eval <= 0;
             rd_control_fifo <= 0;
+            done_out <= 0;
+            done_out_rst <= 0;
             result_out <= r_out;
             status_out <= s_out;
          end
